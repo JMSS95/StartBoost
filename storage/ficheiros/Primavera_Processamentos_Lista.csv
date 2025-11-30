@@ -1,0 +1,29 @@
+﻿Período;Momento de Processamento;Data de Fecho de Pagamento;Contrato;Colaborador;Tipo Mov.;Movimento;Classificação de Remuneração;Quantidade;Valor de Remuneração;Encargo da Remuneração;Valor Sujeito a Dedução;Valor de Dedução;Encargo da Dedução
+2025/07;Antecipado;;C00001-05;Débora Lourenço;Remuneração;RS030 - Subsídio de Férias;Subsídio Férias;20,000000;1363,640000;323,860000;;;
+2025/07;Antecipado;;C00001-05;Débora Lourenço;Dedução;DS001 - IRS;;;;;1363,640000;152,000000;0,000000
+2025/07;Antecipado;;C00001-05;Débora Lourenço;Dedução;DS101 - Segurança Social - Regime Geral;;;;;1363,640000;150,000000;323,860000
+2025/07;Regular;;C00001-05;Débora Lourenço;Remuneração;RS001 - Vencimento;Vencimento;1,000000;1500,000000;356,250000;;;
+2025/07;Regular;;C00001-05;Débora Lourenço;Remuneração;RS011 - Subsídio Alimentação em dias ;Subsídio de Alimentação;23,000000;230,000000;21,850000;;;
+2025/07;Regular;;C00001-05;Débora Lourenço;Dedução;DS001 - IRS;;;;;1592,000000;209,000000;0,000000
+2025/07;Regular;;C00001-05;Débora Lourenço;Dedução;DS101 - Segurança Social - Regime Geral;;;;;1592,000000;175,120000;378,100000
+2025/07;Antecipado;;C00061-01;FranciscadeAlbuque;Remuneração;RS030 - Subsídio de Férias;Subsídio Férias;20,000000;1090,910000;259,090000;;;
+2025/07;Antecipado;;C00061-01;FranciscadeAlbuque;Dedução;DS001 - IRS;;;;;1090,910000;89,000000;0,000000
+2025/07;Antecipado;;C00061-01;FranciscadeAlbuque;Dedução;DS101 - Segurança Social - Regime Geral;;;;;1090,910000;120,000000;259,090000
+2025/07;Regular;;C00061-01;FranciscadeAlbuque;Remuneração;RS001 - Vencimento;Vencimento;1,000000;1200,000000;285,000000;;;
+2025/07;Regular;;C00061-01;FranciscadeAlbuque;Remuneração;RS011 - Subsídio Alimentação em dias ;Subsídio de Alimentação;23,000000;230,000000;21,850000;;;
+2025/07;Regular;;C00061-01;FranciscadeAlbuque;Dedução;DS001 - IRS;;;;;1292,000000;134,000000;0,000000
+2025/07;Regular;;C00061-01;FranciscadeAlbuque;Dedução;DS101 - Segurança Social - Regime Geral;;;;;1292,000000;142,120000;306,850000
+2025/07;Antecipado;;C00062-01;MRMargaridaRocha ;Remuneração;RS030 - Subsídio de Férias;Subsídio Férias;20,000000;1363,640000;323,860000;;;
+2025/07;Antecipado;;C00062-01;MRMargaridaRocha ;Dedução;DS001 - IRS;;;;;1363,640000;152,000000;0,000000
+2025/07;Antecipado;;C00062-01;MRMargaridaRocha ;Dedução;DS101 - Segurança Social - Regime Geral;;;;;1363,640000;150,000000;323,860000
+2025/07;Regular;;C00062-01;MRMargaridaRocha ;Remuneração;RS001 - Vencimento;Vencimento;1,000000;1500,000000;356,250000;;;
+2025/07;Regular;;C00062-01;MRMargaridaRocha ;Remuneração;RS011 - Subsídio Alimentação em dias ;Subsídio de Alimentação;23,000000;230,000000;21,850000;;;
+2025/07;Regular;;C00062-01;MRMargaridaRocha ;Dedução;DS001 - IRS;;;;;1592,000000;209,000000;0,000000
+2025/07;Regular;;C00062-01;MRMargaridaRocha ;Dedução;DS101 - Segurança Social - Regime Geral;;;;;1592,000000;175,120000;378,100000
+2025/07;Antecipado;;C00063-01;MRMarianaMorais;Remuneração;RS030 - Subsídio de Férias;Subsídio Férias;18,000000;900,000000;213,750000;;;
+2025/07;Antecipado;;C00063-01;MRMarianaMorais;Dedução;DS001 - IRS;;;;;900,000000;12,000000;0,000000
+2025/07;Antecipado;;C00063-01;MRMarianaMorais;Dedução;DS101 - Segurança Social - Regime Geral;;;;;900,000000;99,000000;213,750000
+2025/07;Regular;;C00063-01;MRMarianaMorais;Remuneração;RS001 - Vencimento;Vencimento;1,000000;1100,000000;261,250000;;;
+2025/07;Regular;;C00063-01;MRMarianaMorais;Remuneração;RS011 - Subsídio Alimentação em dias ;Subsídio de Alimentação;23,000000;230,000000;21,850000;;;
+2025/07;Regular;;C00063-01;MRMarianaMorais;Dedução;DS001 - IRS;;;;;1192,000000;109,000000;0,000000
+2025/07;Regular;;C00063-01;MRMarianaMorais;Dedução;DS101 - Segurança Social - Regime Geral;;;;;1192,000000;131,120000;283,100000

@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>StartBoost - Nossa Visão</title>
+    <meta
+      name="description"
+      content="Descubra a visão da StartBoost: Impulsionar o ecossistema de startups em Portugal e além, promovendo inovação e sucesso."
+    />
+    <meta
+      name="keywords"
+      content="visão, missão, valores, futuro, inovação, startups, Portugal, StartBoost"
+    />
+
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --primary-color: #007bff; /* Azul para destaque */
+        --secondary-color: #6c757d; /* Cinzento para texto secundário */
+        --accent-color: #28a745; /* Verde para botões de ação */
+        --light-bg: #f8f9fa; /* Fundo claro */
+        --dark-bg: #212529; /* Fundo escuro (ex: footer) */
+        --text-color: #333; /* Cor padrão do texto */
+        --light-text: #f8f9fa; /* Texto claro em fundos escuros */
+      }
+
+      body {
+        font-family: "Roboto", sans-serif;
+        color: var(--text-color);
+        line-height: 1.6;
+        background-color: var(--light-bg); /* Fundo padrão para o corpo */
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Montserrat", sans-serif;
+        color: var(--text-color);
+        font-weight: 700;
+      }
+
+      a {
+        color: var(--primary-color);
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+      }
+
+      a:hover {
+        color: var(--primary-color);
+        text-decoration: underline;
+      }
+
+      /* Header */
+      .header {
+        background-color: #fff;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+        padding: 15px 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .header.scrolled {
+        background-color: rgba(255, 255, 255, 0.95);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      .header .logo h1 {
+        font-size: 2rem;
+        margin: 0;
+        font-weight: 800;
+        color: var(--text-color);
+        line-height: 1;
+      }
+
+      .header .logo i {
+        margin-right: 10px;
+      }
+
+      .header .navmenu ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+      }
+
+      .header .navmenu li {
+        position: relative;
+      }
+
+      .header .navmenu a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 15px;
+        font-family: "Raleway", sans-serif;
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--text-color);
+        white-space: nowrap;
+        transition: 0.3s;
+        position: relative;
+      }
+
+      .header .navmenu a::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        background: var(--primary-color);
+        bottom: 5px;
+        left: 15px;
+        transition: width 0.3s ease;
+      }
+
+      .header .navmenu a:hover::after,
+      .header .navmenu .active::after {
+        width: calc(100% - 30px);
+      }
+
+      .header .navmenu a:hover,
+      .header .navmenu .active {
+        color: var(--primary-color);
+      }
+
+      /* Mobile Nav Toggle (for JavaScript) */
+      .mobile-nav-toggle {
+        color: var(--text-color);
+        font-size: 1.8rem;
+        cursor: pointer;
+        display: none; /* Hidden by default, shown via media query */
+      }
+
+      @media (max-width: 991px) {
+        .header .navmenu {
+          display: none;
+        }
+        .mobile-nav-toggle {
+          display: block;
+        }
+        .header .navmenu.active {
+          display: block;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          width: 100%;
+          background: #fff;
+          box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+          padding: 15px 0;
+          border-top: 1px solid #eee;
+        }
+        .header .navmenu.active ul {
+          flex-direction: column;
+          text-align: center;
+        }
+        .header .navmenu.active li {
+          margin: 10px 0;
+        }
+        .header .navmenu.active a::after {
+          left: 50%;
+          transform: translateX(-50%);
+        }
+      }
+
+      /* Hero Section (for internal pages) */
+      .internal-hero-section {
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          #0056b3 100%
+        );
+        min-height: 40vh; /* Shorter than home hero */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+        color: var(--light-text);
+        padding-top: 120px; /* Adjust for fixed header and content */
+        padding-bottom: 40px;
+      }
+
+      .internal-hero-section::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grid)"/></svg>');
+        opacity: 0.3;
+        z-index: 1;
+      }
+
+      .internal-hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .internal-hero-content h1 {
+        font-size: 3.5rem;
+        font-weight: 800;
+        margin-bottom: 15px;
+        line-height: 1.2;
+        color: var(--light-text);
+      }
+
+      .internal-hero-content p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+        opacity: 0.9;
+      }
+
+      @media (max-width: 768px) {
+        .internal-hero-content h1 {
+          font-size: 2.5rem;
+        }
+        .internal-hero-content p {
+          font-size: 1rem;
+        }
+      }
+
+      /* Sections */
+      .section {
+        padding: 80px 0;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .section-title {
+        text-align: center;
+        padding-bottom: 30px;
+        margin-bottom: 50px;
+      }
+
+      .section-title h2 {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        position: relative;
+        display: inline-block;
+        color: var(--text-color);
+      }
+
+      .section-title h2::after {
+        content: "";
+        position: absolute;
+        width: 90px;
+        height: 4px;
+        background: var(--primary-color);
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 2px;
+      }
+
+      .section-title p {
+        font-size: 1.15rem;
+        color: var(--secondary-color);
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      /* Vision content styling */
+      .vision-block {
+        background: #fff;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        margin-bottom: 30px;
+        transition: all 0.3s ease-in-out;
+        height: 100%; /* Garante que os cartões têm a mesma altura */
+      }
+
+      .vision-block:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+      }
+
+      .vision-block h3 {
+        color: var(--primary-color);
+        font-size: 2rem;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+      }
+
+      .vision-block h3 i {
+        margin-right: 15px;
+        font-size: 2.5rem;
+        color: var(--accent-color);
+      }
+
+      .vision-block p {
+        font-size: 1.1rem;
+        color: var(--text-color);
+      }
+
+      .vision-block ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 20px;
+      }
+
+      .vision-block ul li {
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        font-size: 1.1rem;
+        color: var(--text-color);
+      }
+
+      .vision-block ul li i {
+        margin-right: 10px;
+        color: var(--primary-color);
+        font-size: 1.2rem;
+      }
+
+      /* Call to Action Section */
+      .cta-section {
+        background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+          url("https://via.placeholder.com/1920x600/007bff/ffffff?text=Fundo+CTA")
+            fixed center center; /* Exemplo de imagem de fundo */
+        background-size: cover;
+        padding: 100px 0;
+        text-align: center;
+        color: var(--light-text);
+      }
+
+      .cta-section h2 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: var(--light-text);
+      }
+
+      .cta-section p {
+        font-size: 1.25rem;
+        max-width: 800px;
+        margin: 0 auto 40px auto;
+        opacity: 0.9;
+      }
+
+      .cta-section .btn-cta {
+        background: var(--accent-color);
+        border: 2px solid var(--accent-color);
+        color: var(--light-text);
+        padding: 12px 35px;
+        border-radius: 50px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        text-decoration: none;
+      }
+
+      .cta-section .btn-cta:hover {
+        background: transparent;
+        border-color: var(--accent-color);
+        color: var(--accent-color);
+      }
+
+      /* Footer */
+      .footer {
+        background-color: var(--dark-bg);
+        color: var(--light-text);
+        padding: 60px 0;
+        font-size: 0.9rem;
+      }
+
+      .footer h4 {
+        color: #fff;
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 25px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .footer p {
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      .footer ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer ul li {
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+      }
+
+      .footer ul li i {
+        margin-right: 8px;
+        color: var(--primary-color);
+        font-size: 0.9rem; /* Smaller icon for list items */
+      }
+
+      .footer ul li a {
+        color: rgba(255, 255, 255, 0.7);
+        text-decoration: none;
+        transition: color 0.3s ease-in-out;
+      }
+
+      .footer ul li a:hover {
+        color: var(--primary-color);
+      }
+
+      .footer .social-links a {
+        color: var(--light-text);
+        background: rgba(255, 255, 255, 0.1);
+        margin-right: 10px;
+        border-radius: 50%;
+        width: 36px;
+        height: 36px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease-in-out;
+        font-size: 1.1rem;
+      }
+
+      .footer .social-links a:hover {
+        background: var(--primary-color);
+        color: #fff;
+      }
+
+      .footer hr {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .footer .text-center {
+        color: rgba(255, 255, 255, 0.6);
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between py-3">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <i
+              class="bi bi-rocket-takeoff"
+              style="font-size: 2rem; color: var(--primary-color)"
+            ></i>
+            <h1>StartBoost</h1>
+          </a>
+
+          <nav class="navmenu">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="visao.html" class="active">Visão</a></li>
+              <li><a href="sobrenos.html">Sobre Nós</a></li>
+              <li><a href="servicos.html">Serviços</a></li>
+              <li><a href="equipa.html">Equipa</a></li>
+              <li><a href="planos.html">Planos e Preços</a></li>
+              <li><a href="contactos.html">Contactos</a></li>
+              <li><a href="../../app/views/auth/login.php">Login</a></li>
+            </ul>
+          </nav>
+          <i class="mobile-nav-toggle bi bi-list"></i>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="vision-hero" class="internal-hero-section">
+        <div class="container" data-aos="fade-up" data-aos-duration="1000">
+          <div class="internal-hero-content">
+            <h1>A Nossa Visão: Impulsionando o Futuro das Startups</h1>
+            <p>
+              Na StartBoost, acreditamos no poder da inovação e no potencial
+              ilimitado dos empreendedores. Desenhamos um futuro onde ideias
+              ousadas se transformam em realidades de sucesso.
+            </p>
+          </div>
+        </div>
+      </section>
+      ---
+
+      <section id="vision-mission-values" class="section">
+        <div class="container">
+          <div class="section-title" data-aos="fade-up">
+            <h2>Missão, Visão e Valores</h2>
+            <p>
+              Nosso propósito fundamental, o futuro que almejamos e os
+              princípios que nos guiam.
+            </p>
+          </div>
+
+          <div class="row g-4 justify-content-center">
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="vision-block">
+                <h3><i class="bi bi-bullseye"></i> Nossa Missão</h3>
+                <p>
+                  Fornecer uma plataforma digital robusta e um ecossistema de
+                  suporte completo para incubar, acelerar e gerir startups,
+                  democratizando o acesso a recursos essenciais para o seu
+                  crescimento e sucesso.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="vision-block">
+                <h3><i class="bi bi-eye"></i> Nossa Visão</h3>
+                <p>
+                  Ser a plataforma líder e de referência no ecossistema de
+                  inovação para startups, reconhecida por conectar os melhores
+                  talentos, recursos e oportunidades, fomentando uma cultura de
+                  empreendedorismo de alto impacto.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-4 col-md-12"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <div class="vision-block">
+                <h3><i class="bi bi-star"></i> Nossos Valores</h3>
+                <ul>
+                  <li>
+                    <i
+                      class="bi bi-check-circle-fill"
+                      style="color: var(--primary-color)"
+                    ></i>
+                    Inovação Contínua: mos sempre novas formas de melhorar
+                    e agregar valor.
+                  </li>
+                  <li>
+                    <i
+                      class="bi bi-check-circle-fill"
+                      style="color: var(--primary-color)"
+                    ></i>
+                    Colaboração: Acreditamos que o sucesso é construído em
+                    conjunto.
+                  </li>
+                  <li>
+                    <i
+                      class="bi bi-check-circle-fill"
+                      style="color: var(--primary-color)"
+                    ></i>
+                    Integridade: Operamos com transparência, ética e
+                    responsabilidade.
+                  </li>
+                  <li>
+                    <i
+                      class="bi bi-check-circle-fill"
+                      style="color: var(--primary-color)"
+                    ></i>
+                    Orientação para o Sucesso: Nosso foco principal é o
+                    crescimento e a concretização dos objetivos das startups.
+                  </li>
+                  <li>
+                    <i
+                      class="bi bi-check-circle-fill"
+                      style="color: var(--primary-color)"
+                    ></i>
+                    Excelência: mos a mais alta qualidade em todos os
+                    nossos serviços e interações.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      ---
+
+      <section id="cta" class="cta-section section" data-aos="zoom-in">
+        <div class="container">
+          <h2>Pronto para Fazer Parte do Nosso Futuro?</h2>
+          <p>
+            Junte-se à comunidade StartBoost e desbloqueie o verdadeiro
+            potencial da sua ideia.
+          </p>
+          <a href="planos.html" class="btn-cta">Ver Planos e Preços</a>
+        </div>
+      </section>
+      ---
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-6">
+            <h4>StartBoost</h4>
+            <p>
+              Plataforma digital completa para incubação, aceleração e gestão
+              contábil-fiscal de startups. Conectamos empreendedores ao sucesso.
+            </p>
+            <div class="social-links mt-3">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6 footer-links">
+            <h4>Links Úteis</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="sobrenos.html">Sobre Nós</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="servicos.html">Serviços</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="planos.html">Planos</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="contactos.html">Contactos</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4>Serviços</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#">Incubação Digital</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#">Gestão Contábil</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i> <a href="#">Matchmaking</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i> <a href="#">Mentoria</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#">Coworking Virtual</a>
+              </li>
+            </ul>
+          </div>
+          <div
+            class="col-lg-3 col-md-6 footer-contact text-center text-md-start"
+          >
+            <h4>Contactos</h4>
+            <p>
+              <i class="bi bi-geo-alt"></i> Pinhal Novo, Setúbal, Portugal<br /><br />
+              <i class="bi bi-envelope"></i> info@startupboost.pt<br /><br />
+              <i class="bi bi-phone"></i> +351 xxx xxx xxx<br />
+            </p>
+          </div>
+        </div>
+        <hr class="my-4" />
+        <div class="text-center">
+          <p>&copy; 2025 StartBoost. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <script>
+      // Initialize AOS
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100,
+      });
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute("href");
+
+          // Check if the target is on the current page
+          if (targetId.startsWith("#") && document.querySelector(targetId)) {
+            document.querySelector(targetId).scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          } else {
+            // If it's a link to another page (e.g., login.html) or a section on another page, navigate directly
+            window.location.href = this.href;
+          }
+
+          // Close mobile menu after clicking a link
+          const navmenu = document.querySelector(".navmenu");
+          const mobileNavToggle = document.querySelector(".mobile-nav-toggle");
+          if (navmenu.classList.contains("active")) {
+            navmenu.classList.remove("active");
+            mobileNavToggle.classList.remove("bi-x");
+            mobileNavToggle.classList.add("bi-list");
+          }
+        });
+      });
+
+      // Header scroll effect
+      window.addEventListener("scroll", function () {
+        const header = document.querySelector(".header");
+        if (window.scrollY > 100) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      // Mobile menu toggle
+      const mobileNavToggle = document.querySelector(".mobile-nav-toggle");
+      const navmenu = document.querySelector(".navmenu");
+
+      mobileNavToggle.addEventListener("click", function () {
+        navmenu.classList.toggle("active");
+        this.classList.toggle("bi-list");
+        this.classList.toggle("bi-x");
+      });
+
+      // Set 'Visão' as active in the navigation
+      document.addEventListener("DOMContentLoaded", () => {
+        const navLinks = document.querySelectorAll(".navmenu ul li a");
+        navLinks.forEach((link) => {
+          link.classList.remove("active");
+          if (link.getAttribute("href") === "visao.html") {
+            link.classList.add("active");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,712 @@
+/**
+ * ========================================
+ * AG GRID - ESTILOS UNIFICADOS PADRONIZADOS
+ * ========================================
+ *
+ * Sistema de estilos consistente para todas as tabelas AG Grid
+ * em todos os dashboards (Executivo, RH, Comercial, Principal, Financeiro)
+ *
+ * Este arquivo consolida:
+ * - ag-grid.css (CDN) - via @import
+ * - ag-theme-quartz.css (CDN) - via @import
+ * - ag-grid-global.css (anterior)
+ * - dashboard-executivo-tabler.css (específico)
+ * - Todos os estilos inline dos grids
+ *
+ * Versão: 3.0 - UNIFICADO COM IMPORTS
+ * Data: 18/10/2025
+ */
+
+/* ============================================
+   0. IMPORTS - AG Grid Base CSS (DEVE VIR PRIMEIRO!)
+   ============================================ */
+/* NOTA: Na AG Grid v34, apenas importamos o TEMA, NÃO o ag-grid.css base */
+@import url("https://cdn.jsdelivr.net/npm/ag-grid-community@34.2.0/styles/ag-theme-quartz.min.css");
+
+/* ============================================
+   1. TEMA BASE - Integração com Tabler (AG Grid v34)
+   ============================================
+
+   As linhas @import acima carregam os estilos base do AG Grid.
+   Este CSS contém APENAS customizações e overrides.
+   ============================================ */
+.ag-theme-quartz {
+  /* Tipografia */
+  --ag-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --ag-font-size: 14px;
+
+  /* Cores de fundo */
+  --ag-background-color: #ffffff;
+  --ag-header-background-color: #f8f9fa;
+  --ag-odd-row-background-color: #fafbfc;
+  --ag-row-hover-color: #f0f1f3;
+  --ag-selected-row-background-color: #e7f3ff;
+
+  /* Cores de texto */
+  --ag-foreground-color: #1e293b;
+  --ag-header-foreground-color: #475569;
+  --ag-secondary-foreground-color: #64748b;
+
+  /* Bordas */
+  --ag-border-color: #e2e8f0;
+  --ag-row-border-color: #f1f5f9;
+  --ag-border-radius: 6px;
+
+  /* Espaçamento */
+  --ag-grid-size: 4px;
+  --ag-cell-horizontal-padding: 16px;
+  --ag-cell-vertical-padding: 8px;
+  --ag-header-height: 44px;
+  --ag-row-height: 40px;
+
+  /* Line height para centralização vertical */
+  --ag-line-height: 1.5;
+
+  /* Sombras e efeitos */
+  border: 1px solid var(--ag-border-color);
+  border-radius: var(--ag-border-radius);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* ============================================
+   3. CONTAINER PADRONIZADO
+   ============================================ */
+.ag-grid-container {
+  width: 100%;
+  border-radius: var(--ag-border-radius);
+  overflow: hidden;
+  position: relative;
+}
+
+.ag-grid-container.overflow-hidden {
+  overflow: hidden;
+}
+
+/* Altura específica para grids de gestão de dados */
+.ag-grid-container.gestao-dados {
+  height: 600px;
+  min-height: 400px;
+}
+
+/* Garantir que os grids AG têm dimensões corretas */
+.ag-theme-quartz {
+  position: relative;
+}
+
+/* Forçar visibilidade dos grids dentro de tabs */
+/* NOTA: #grid-balancete, #grid-balanco, #grid-demonstracoes, #grid-fluxo NÃO estão aqui porque são controlados por toggle no Dashboard Executivo */
+#grid-dr,
+#grid-colaboradores,
+#grid-vencimentos,
+#grid-processamentos,
+#grid-compras-artigo,
+#grid-compras-fornecedor,
+#grid-compras-periodo,
+#grid-vendas-artigo,
+#grid-vendas-cliente,
+#grid-vendas-periodo {
+  display: block !important;
+  visibility: visible !important;
+}
+
+/* Grid Balancete na Gestão de Dados (não tem toggle) */
+#grid-balancete.gestao-dados {
+  display: block !important;
+  visibility: visible !important;
+}
+
+/* Grids RH na Gestão de Dados (forçar visibilidade) */
+#grid-colaboradores.gestao-dados,
+#grid-vencimentos.gestao-dados,
+#grid-processamentos.gestao-dados {
+  display: block !important;
+  visibility: visible !important;
+}
+
+/* ============================================
+   4. ALTURAS PADRONIZADAS POR DASHBOARD
+   ============================================ */
+
+/* Dashboard Executivo - Grids com IDs específicos */
+#grid-balancete:not(.gestao-dados),
+#grid-balanco:not(.gestao-dados),
+#grid-demonstracoes,
+#grid-fluxo,
+#racios-grid {
+  height: 400px !important;
+  width: 100% !important;
+  max-height: 400px !important;
+  overflow: hidden;
+}
+
+/* Garantir que os grids do executivo com classe ag-grid-container também têm altura */
+/* Especificidade adicional para .ag-grid-container */
+#grid-balancete.ag-grid-container,
+#grid-balanco.ag-grid-container,
+#grid-demonstracoes.ag-grid-container,
+#grid-fluxo.ag-grid-container {
+  height: 400px !important;
+  min-height: 400px !important;
+  max-height: 400px !important;
+}
+
+/* Dashboard RH - Alturas específicas */
+#grid-mapa-vencimentos,
+#grid-processamentos:not(.gestao-dados) {
+  height: 500px !important;
+  width: 100% !important;
+  max-height: 500px !important;
+  overflow: hidden;
+}
+
+/* Gestão de Dados RH - Alturas específicas */
+#grid-colaboradores.gestao-dados,
+#grid-vencimentos.gestao-dados,
+#grid-processamentos.gestao-dados {
+  height: 600px !important;
+  width: 100% !important;
+  max-height: 600px !important;
+  overflow: auto;
+}
+
+/* Dashboard Comercial - Alturas específicas */
+/* Containers e Grids AG Grid */
+#top-clientes-table,
+#compras-table,
+#agGridTopClientes,
+#agGridCompras {
+  height: 400px !important;
+  width: 100% !important;
+  max-height: 400px !important;
+  overflow: hidden;
+}
+
+/* Gestão de Dados Comercial - mesma altura que RH e Financeiro */
+#grid-compras-artigo.gestao-dados,
+#grid-compras-fornecedor.gestao-dados,
+#grid-compras-periodo.gestao-dados,
+#grid-vendas-artigo.gestao-dados,
+#grid-vendas-cliente.gestao-dados,
+#grid-vendas-periodo.gestao-dados {
+  height: 600px !important;
+  width: 100% !important;
+  max-height: 600px !important;
+  overflow: auto;
+}
+
+/* Dashboard Financeiro - Alturas específicas */
+/* Gestão de Dados Financeiros */
+#grid-balancete.gestao-dados,
+#grid-balanco.gestao-dados,
+#grid-dr.gestao-dados {
+  height: 600px !important;
+  width: 100% !important;
+  max-height: 600px !important;
+  overflow: auto;
+}
+
+.ag-grid-container {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* Forçar largura total das colunas do DR */
+#grid-dr .ag-header,
+#grid-dr .ag-root-wrapper {
+  width: 100% !important;
+}
+
+/* Remover regras antigas do dr-container (não é mais usado) */
+
+/* Dashboard Principal - Alturas específicas */
+#grid-top-clientes,
+#grid-indicadores {
+  height: 300px !important;
+  width: 100% !important;
+}
+
+/* Admin - Alturas específicas */
+#gridUtilizadores {
+  height: 600px !important;
+  width: 100% !important;
+  max-height: 600px !important;
+  overflow: hidden;
+}
+
+#logsGrid {
+  height: 500px !important;
+  width: 100% !important;
+  max-height: 500px !important;
+  overflow: hidden;
+}
+
+/* ============================================
+   5. ESTADOS INICIAIS - CHARTS E GRIDS
+   ============================================ */
+
+/* Dashboard Executivo - Charts e Grids */
+
+/* Charts - Alturas e larguras */
+/* UNIFORMIZADO: Todos os charts do Dashboard Executivo têm 480px */
+.chart-container,
+#balancete-chart,
+#balanco-chart,
+#demonstracoes-chart,
+#fluxo-chart {
+  width: 100%;
+  height: 480px;
+}
+
+/* Dashboard Executivo specific */
+.dashboard-executivo-chart {
+  height: 400px !important;
+}
+
+.dashboard-executivo-grid {
+  height: 400px !important;
+  max-height: 400px !important;
+  min-height: 400px !important;
+}
+
+/* Ocultar grids por padrão - JavaScript vai sobrepor com inline style */
+#grid-balancete.ag-grid-container,
+#grid-balanco.ag-grid-container,
+#grid-demonstracoes.ag-grid-container,
+#grid-fluxo.ag-grid-container,
+#racios-grid {
+  display: none;
+}
+
+/* Mostrar charts por padrão */
+#balancete-chart,
+#balanco-chart,
+#demonstracoes-chart,
+#fluxo-chart,
+#racios-chart {
+  display: block;
+}
+
+/* Input de pesquisa compacto */
+.search-input-compact {
+  max-width: 180px;
+}
+
+/* Gráfico de Rácios - maior altura devido a 4 mini-gráficos em grid */
+#racios-chart {
+  width: 100%;
+  height: auto;
+  min-height: 530px;
+  max-height: 630px;
+}
+
+#racios-chart.dashboard-executivo-chart {
+  min-height: 500px;
+  max-height: 600px;
+}
+
+/* Garantir que os mini-gráficos de rácios não excedem o container */
+#racios-chart .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+#racios-chart .col-md-6 {
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+}
+
+#racios-chart .card {
+  margin-bottom: 0.5rem;
+}
+
+/* Estados iniciais de visibilidade - Dashboard Executivo */
+/* PADRÃO UNIFORME: Todas as tabs mostram GRÁFICO por padrão */
+
+/* Balancete: Chart visível, Grid oculto */
+#balancete-chart {
+  display: block;
+}
+
+#grid-balancete {
+  display: none;
+}
+
+/* Balanço: Chart visível, Grid oculto */
+#balanco-chart {
+  display: block;
+}
+
+#balanco-grid {
+  display: none;
+}
+
+/* Demonstrações: Chart visível, Grid oculto */
+#demonstracoes-chart {
+  display: block;
+}
+
+#demonstracoes-grid {
+  display: none;
+}
+
+/* Fluxo: Chart visível, Grid oculto */
+#fluxo-chart {
+  display: block;
+}
+
+#fluxo-grid {
+  display: none;
+}
+
+/* Rácios: Chart visível, Grid oculto */
+#racios-chart {
+  display: block;
+}
+
+#racios-grid {
+  display: none;
+}
+
+/* ============================================
+   6. VISIBILIDADE GERAL DOS GRIDS
+   ============================================ */
+
+/* Garantir que grids RH, Comercial, Financeiro e Principal estão visíveis */
+#grid-mapa-vencimentos,
+#grid-processamentos,
+#top-clientes-table,
+#compras-table,
+#grid-compras-artigo,
+#grid-compras-fornecedor,
+#grid-compras-periodo,
+#grid-vendas-artigo,
+#grid-vendas-cliente,
+#grid-vendas-periodo,
+#grid-balanco,
+#grid-dr,
+#grid-top-clientes,
+#grid-indicadores {
+  display: block;
+  visibility: visible;
+}
+
+/* ============================================
+   7. RESPONSIVIDADE
+   ============================================ */
+
+@media (max-width: 768px) {
+  /* Reduzir altura em tablets */
+  #grid-balancete,
+  #balanco-grid,
+  #demonstracoes-grid,
+  #fluxo-grid {
+    height: 320px !important;
+  }
+
+  #racios-grid,
+  #grid-mapa-vencimentos,
+  #grid-processamentos {
+    height: 420px !important;
+  }
+
+  #top-clientes-table,
+  #compras-table,
+  #grid-compras-artigo,
+  #grid-compras-fornecedor,
+  #grid-compras-periodo,
+  #grid-vendas-artigo,
+  #grid-vendas-cliente,
+  #grid-vendas-periodo {
+    height: 350px !important;
+  }
+
+  #grid-balanco,
+  #grid-dr {
+    height: 500px !important;
+  }
+
+  #grid-top-clientes,
+  #grid-indicadores {
+    height: 250px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  /* Reduzir ainda mais em mobile */
+  #grid-balancete,
+  #balanco-grid,
+  #demonstracoes-grid,
+  #grid-fluxo {
+    height: 400px !important;
+  }
+
+  #racios-grid,
+  #grid-mapa-vencimentos,
+  #grid-processamentos {
+    height: 450px !important;
+  }
+
+  #top-clientes-table,
+  #compras-table,
+  #grid-compras-artigo,
+  #grid-compras-fornecedor,
+  #grid-compras-periodo,
+  #grid-vendas-artigo,
+  #grid-vendas-cliente,
+  #grid-vendas-periodo {
+    height: 300px !important;
+  }
+
+  #grid-balanco,
+  #grid-dr {
+    height: 450px !important;
+  }
+
+  #grid-top-clientes,
+  #grid-indicadores {
+    height: 200px !important;
+  }
+}
+
+/* ============================================
+   7. ESTILOS ADICIONAIS PARA MELHOR UX
+   ============================================ */
+
+/* Loading overlay */
+.ag-grid-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+}
+
+/* Empty state */
+.ag-grid-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--ag-secondary-foreground-color);
+  font-style: italic;
+}
+
+/* Scrollbar customizado */
+.ag-theme-quartz ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.ag-theme-quartz ::-webkit-scrollbar-track {
+  background: var(--ag-background-color);
+}
+
+.ag-theme-quartz ::-webkit-scrollbar-thumb {
+  background: var(--ag-border-color);
+  border-radius: 4px;
+}
+
+.ag-theme-quartz ::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
+
+/* ============================================
+   9. ESTILOS PARA TABELAS DE DASHBOARDS
+   ============================================ */
+
+/* Tabelas no Dashboard RH */
+#grid-mapa-vencimentos,
+#grid-processamentos {
+  height: 500px;
+  width: 100%;
+}
+
+/* Tabelas no Dashboard Comercial */
+#agGridTopClientes,
+#agGridCompras {
+  height: 400px;
+  width: 100%;
+}
+
+/* Container das tabelas com tabs */
+.tab-pane .ag-theme-quartz {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.tab-pane .ag-theme-quartz:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Header das tabelas em tabs */
+.tab-pane h3 {
+  color: #1e293b;
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin-bottom: 0.25rem;
+}
+
+.tab-pane .text-secondary {
+  color: #64748b !important;
+  font-size: 0.875rem;
+}
+
+
+.tab-pane .input-icon {
+  position: relative;
+}
+
+.tab-pane .input-icon input {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem 0.5rem 2.5rem;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+}
+
+.tab-pane .input-icon input:focus {
+  border-color: #206bc4;
+  box-shadow: 0 0 0 3px rgba(32, 107, 196, 0.1);
+  outline: none;
+}
+
+.tab-pane .input-icon-addon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+  z-index: 1;
+}
+
+/* Espaçamento e layout dos containers */
+.tab-pane .d-flex.justify-content-between {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  margin-bottom: 1.5rem;
+}
+
+/* Animação de fade-in para as tabs */
+.tab-pane {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Estilos para tabelas em cards (Dashboard Comercial) */
+.card-body .ag-theme-quartz {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.card-body .ag-theme-quartz:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Header das tabelas em cards */
+.card-body h3:not(.card-title) {
+  color: #1e293b;
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin-bottom: 0.25rem;
+}
+
+.card-body .text-secondary.small {
+  color: #64748b !important;
+  font-size: 0.875rem;
+}
+
+/* Input de pesquisa estilizado em cards */
+.card-body .input-icon {
+  position: relative;
+  width: 280px;
+}
+
+.card-body .input-icon input {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem 0.5rem 2.5rem;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+}
+
+.card-body .input-icon input:focus {
+  border-color: #206bc4;
+  box-shadow: 0 0 0 3px rgba(32, 107, 196, 0.1);
+  outline: none;
+}
+
+.card-body .input-icon-addon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+  z-index: 1;
+}
+
+/* Espaçamento e layout dos containers em cards */
+.card-body .d-flex.justify-content-between {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  margin-bottom: 1.5rem;
+}
+
+/* ============================================
+   8. COMPATIBILIDADE COM LEGACY
+   ============================================ */
+
+/* Suporte para IDs antigos */
+#agGrid {
+  height: 500px;
+}
+
+/* Suporte para classes antigas */
+.ag-theme-alpine {
+  /* Herdar estilos do quartz para compatibilidade */
+  --ag-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --ag-font-size: 14px;
+  --ag-background-color: #ffffff;
+  --ag-header-background-color: #f8f9fa;
+  --ag-odd-row-background-color: #fafbfc;
+  --ag-row-hover-color: #f0f1f3;
+  --ag-selected-row-background-color: #e7f3ff;
+  --ag-foreground-color: #1e293b;
+  --ag-header-foreground-color: #475569;
+  --ag-secondary-foreground-color: #64748b;
+  --ag-border-color: #e2e8f0;
+  --ag-row-border-color: #f1f5f9;
+  --ag-border-radius: 6px;
+  --ag-grid-size: 4px;
+  --ag-cell-horizontal-padding: 16px;
+  --ag-cell-vertical-padding: 8px;
+  --ag-header-height: 44px;
+  --ag-row-height: 40px;
+  --ag-line-height: 1.5;
+  border: 1px solid var(--ag-border-color);
+  border-radius: var(--ag-border-radius);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}

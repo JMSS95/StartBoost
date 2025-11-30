@@ -1,0 +1,47 @@
+/* Admin Utilizadores - Estilos */
+
+.campos-especificos {
+  border-top: 2px solid #e9ecef;
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.campos-especificos h4 {
+  color: #206bc4;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.form-label.required::after {
+  content: " *";
+  color: #d63939;
+}
+
+/* Garantir que todos os badges têm texto branco */
+.badge {
+  color: white !important;
+}
+
+/* Ajustar cor de fundo do badge warning para ficar mais escuro */
+.badge.bg-warning {
+  background-color: #f59f00 !important;
+}
+
+/* Avatar pequeno no header */
+.avatar.avatar-header-sm {
+  background-color: #d63939 !important;
+  color: white !important;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Dropdown menu com z-index fixo */
+.dropdown-menu-admin {
+  position: absolute;
+  z-index: 1050;
+}

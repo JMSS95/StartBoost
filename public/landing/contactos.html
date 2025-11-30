@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>StartBoost - Contactos</title>
+    <meta
+      name="description"
+      content="Entre em contacto com a StartBoost. Estamos disponíveis para responder às suas questões e apoiar a sua startup."
+    />
+    <meta
+      name="keywords"
+      content="contacto, contactos, email, telefone, morada, suporte, ajuda, startupboost"
+    />
+
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --primary-color: #007bff; /* Azul para destaque */
+        --secondary-color: #6c757d; /* Cinzento para texto secundário */
+        --accent-color: #28a745; /* Verde para botões de ação */
+        --light-bg: #f8f9fa; /* Fundo claro */
+        --dark-bg: #212529; /* Fundo escuro (ex: footer) */
+        --text-color: #333; /* Cor padrão do texto */
+        --light-text: #f8f9fa; /* Texto claro em fundos escuros */
+      }
+
+      body {
+        font-family: "Roboto", sans-serif;
+        color: var(--text-color);
+        line-height: 1.6;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Montserrat", sans-serif;
+        color: var(--text-color);
+        font-weight: 700;
+      }
+
+      a {
+        color: var(--primary-color);
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+      }
+
+      a:hover {
+        color: var(--primary-color);
+        text-decoration: underline;
+      }
+
+      /* Header */
+      .header {
+        background-color: #fff;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+        padding: 15px 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .header.scrolled {
+        background-color: rgba(255, 255, 255, 0.95);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      .header .logo h1 {
+        font-size: 2rem;
+        margin: 0;
+        font-weight: 800;
+        color: var(--text-color);
+        line-height: 1;
+      }
+
+      .header .logo i {
+        margin-right: 10px;
+      }
+
+      .header .navmenu ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+      }
+
+      .header .navmenu li {
+        position: relative;
+      }
+
+      .header .navmenu a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 15px;
+        font-family: "Raleway", sans-serif;
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--text-color);
+        white-space: nowrap;
+        transition: 0.3s;
+        position: relative;
+      }
+
+      .header .navmenu a::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        background: var(--primary-color);
+        bottom: 5px;
+        left: 15px;
+        transition: width 0.3s ease;
+      }
+
+      .header .navmenu a:hover::after,
+      .header .navmenu .active::after {
+        width: calc(100% - 30px);
+      }
+
+      .header .navmenu a:hover,
+      .header .navmenu .active {
+        color: var(--primary-color);
+      }
+
+      /* Mobile Nav Toggle (for JavaScript) */
+      .mobile-nav-toggle {
+        color: var(--text-color);
+        font-size: 1.8rem;
+        cursor: pointer;
+        display: none; /* Hidden by default, shown via media query */
+      }
+
+      @media (max-width: 991px) {
+        .header .navmenu {
+          display: none;
+        }
+        .mobile-nav-toggle {
+          display: block;
+        }
+        .header .navmenu.active {
+          display: block;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          width: 100%;
+          background: #fff;
+          box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+          padding: 15px 0;
+          border-top: 1px solid #eee;
+        }
+        .header .navmenu.active ul {
+          flex-direction: column;
+          text-align: center;
+        }
+        .header .navmenu.active li {
+          margin: 10px 0;
+        }
+        .header .navmenu.active a::after {
+          left: 50%;
+          transform: translateX(-50%);
+        }
+      }
+
+      /* Page Hero Section */
+      .page-hero {
+        background-color: var(--primary-color);
+        color: var(--light-text);
+        padding: 150px 0 80px 0; /* Ajustado para mais espaço no topo por causa do header fixo */
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40vh; /* Altura mínima para impacto */
+      }
+
+      .page-hero-content {
+        z-index: 10;
+      }
+
+      .page-hero-content h1 {
+        font-size: 3.5rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: var(--light-text);
+      }
+
+      .page-hero-content p {
+        font-size: 1.25rem;
+        max-width: 700px;
+        margin: 0 auto;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      /* Sections */
+      .section {
+        padding: 80px 0;
+        overflow: hidden;
+      }
+
+      .section-title {
+        text-align: center;
+        padding-bottom: 30px;
+      }
+
+      .section-title h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        position: relative;
+        display: inline-block;
+      }
+
+      .section-title h2::after {
+        content: "";
+        position: absolute;
+        width: 80px;
+        height: 4px;
+        background: var(--primary-color);
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 2px;
+      }
+
+      .section-title p {
+        font-size: 1.1rem;
+        color: var(--secondary-color);
+        margin-bottom: 0;
+      }
+
+      /* About Section (repurposed for Services Intro / General Contact Info) */
+      .about .img-fluid {
+        border-radius: 10px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        transition: all 0.5s ease;
+      }
+
+      .about .img-fluid:hover {
+        transform: scale(1.01);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      .about .content h3 {
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: var(--text-color);
+      }
+
+      .about .content p {
+        color: var(--secondary-color);
+        margin-bottom: 15px;
+      }
+
+      .about .content ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .about .content ul li {
+        padding-left: 0;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: flex-start;
+        color: var(--text-color);
+      }
+
+      .about .content ul li i {
+        color: var(--primary-color);
+        font-size: 1.2rem;
+        margin-right: 10px;
+        margin-top: 4px;
+        flex-shrink: 0; /* Previne o ícone de encolher */
+      }
+
+      .about .content ul li span {
+        font-weight: 500;
+        color: var(--text-color);
+      }
+
+      /* Info Box Card (adapted from pricing-plan-card) */
+      .contact-info-section {
+        background-color: var(--light-bg);
+      }
+
+      .info-box-card {
+        background: #fff;
+        padding: 40px 30px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease-in-out;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center; /* Centraliza conteúdo verticalmente */
+      }
+
+      .info-box-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      .info-box-card .info-icon {
+        font-size: 3rem;
+        color: var(--primary-color);
+        margin-bottom: 20px;
+      }
+
+      .info-box-card h3 {
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        color: var(--text-color);
+      }
+
+      .info-box-card p {
+        font-size: 1.1rem;
+        color: var(--secondary-color);
+        margin-bottom: 0;
+      }
+
+      /* Contact Form */
+      .contact-form-section {
+        padding-top: 0; /* Remove padding extra para ficar mais próximo das info-boxes */
+      }
+
+      .php-email-form {
+        background: #fff;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        width: 100%;
+      }
+
+      .php-email-form .form-group {
+        margin-bottom: 20px;
+      }
+
+      .php-email-form input,
+      .php-email-form textarea {
+        border-radius: 5px;
+        box-shadow: none;
+        font-size: 16px;
+        padding: 12px 15px;
+        border: 1px solid #ced4da;
+        width: 100%; /* Garantir que ocupam a largura total */
+      }
+
+      .php-email-form input:focus,
+      .php-email-form textarea:focus {
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25);
+        outline: 0;
+      }
+
+      .php-email-form textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      .php-email-form .my-3 {
+        text-align: center;
+      }
+
+      .php-email-form .loading {
+        display: none;
+        color: #555;
+        text-align: center;
+        padding: 8px;
+      }
+
+      .php-email-form .error-message {
+        display: none;
+        color: #fff;
+        background: #ed3c0d;
+        text-align: left;
+        padding: 15px;
+        font-weight: 600;
+      }
+
+      .php-email-form .sent-message {
+        display: none;
+        color: #fff;
+        background: #18d26e;
+        text-align: center;
+        padding: 15px;
+        font-weight: 600;
+      }
+
+      .php-email-form .text-center button[type="submit"] {
+        background: var(--primary-color);
+        border: 0;
+        padding: 12px 35px;
+        color: #fff;
+        transition: all 0.3s ease-in-out;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1.05rem;
+      }
+
+      .php-email-form .text-center button[type="submit"]:hover {
+        background: #0056b3; /* Um pouco mais escuro que primary-color */
+      }
+
+      /* Call to Action */
+      .call-to-action {
+        position: relative;
+        padding: 100px 0;
+        text-align: center;
+        color: var(--light-text);
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .call-to-action img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+      }
+
+      .call-to-action::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6); /* Overlay */
+        z-index: 2;
+      }
+
+      .call-to-action .container {
+        position: relative;
+        z-index: 3;
+      }
+
+      .call-to-action h3 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: var(--light-text);
+      }
+
+      .call-to-action p {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .call-to-action .cta-btn {
+        display: inline-block;
+        background: var(--accent-color);
+        color: #fff;
+        padding: 12px 35px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease-in-out;
+        border: 2px solid var(--accent-color);
+        font-size: 1.1rem;
+      }
+
+      .call-to-action .cta-btn:hover {
+        background: transparent;
+        color: var(--accent-color);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 255, 0, 0.2);
+      }
+
+      /* Footer */
+      .footer {
+        background-color: var(--dark-bg);
+        color: var(--light-text);
+        padding: 60px 0;
+        font-size: 0.9rem;
+      }
+
+      .footer h4 {
+        color: #fff;
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 25px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .footer p {
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      .footer ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer ul li {
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+      }
+
+      .footer ul li i {
+        margin-right: 8px;
+        color: var(--primary-color);
+      }
+
+      .footer ul li a {
+        color: rgba(255, 255, 255, 0.7);
+        text-decoration: none;
+        transition: color 0.3s ease-in-out;
+      }
+
+      .footer ul li a:hover {
+        color: var(--primary-color);
+      }
+
+      .footer .social-links a {
+        color: var(--light-text);
+        background: rgba(255, 255, 255, 0.1);
+        margin-right: 10px;
+        border-radius: 50%;
+        width: 36px;
+        height: 36px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease-in-out;
+        font-size: 1.1rem;
+      }
+
+      .footer .social-links a:hover {
+        background: var(--primary-color);
+        color: #fff;
+      }
+
+      .footer hr {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .footer .text-center {
+        color: rgba(255, 255, 255, 0.6);
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between py-3">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <i
+              class="bi bi-rocket-takeoff"
+              style="font-size: 2rem; color: var(--primary-color)"
+            ></i>
+            <h1>StartBoost</h1>
+          </a>
+
+          <nav class="navmenu">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="visao.html">Visão</a></li>
+              <li><a href="sobrenos.html">Sobre Nós</a></li>
+              <li><a href="servicos.html">Serviços</a></li>
+              <li><a href="equipa.html">Equipa</a></li>
+              <li><a href="planos.html">Planos e Preços</a></li>
+              <li><a href="contactos.html" class="active">Contactos</a></li>
+              <li><a href="../../app/views/auth/login.php">Login</a></li>
+            </ul>
+          </nav>
+          <i class="mobile-nav-toggle bi bi-list"></i>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div
+            class="page-hero-content"
+            data-aos="fade-up"
+            data-aos-duration="800"
+          >
+            <h1>Fale Connosco</h1>
+            <p>
+              Estamos aqui para ajudar a sua startup a prosperar. Envie-nos uma
+              mensagem ou utilize os nossos contactos diretos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="informacoes-contacto" class="about section">
+        <div class="container">
+          <div class="section-title" data-aos="fade-up">
+            <h2>Informações de Contacto</h2>
+            <p>
+              Precisa de falar connosco? Estamos disponíveis através de diversos
+              canais.
+            </p>
+          </div>
+          <div class="row gy-4 align-items-center">
+            <div class="col-lg-5" data-aos="fade-right" data-aos-delay="100">
+              <img
+                src="https://images.unsplash.com/photo-1552581234-26160f608093?w=600&h=400&fit=crop"
+                class="img-fluid"
+                alt="Pessoas a colaborar em escritório"
+              />
+            </div>
+            <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
+              <div class="content">
+                <h3>Estamos Prontos para Atender as Suas Necessidades</h3>
+                <p>
+                  A sua jornada empreendedora é importante para nós. Seja para
+                  esclarecer dúvidas, solicitar um orçamento ou agendar uma
+                  reunião, a nossa equipa está à disposição para lhe oferecer o
+                  melhor suporte.
+                </p>
+                <ul>
+                  <li data-aos="fade-up" data-aos-delay="300">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <span
+                      >Localização Conveniente: Pinhal Novo, Setúbal,
+                      Portugal.</span
+                    >
+                  </li>
+                  <li data-aos="fade-up" data-aos-delay="400">
+                    <i class="bi bi-envelope-fill"></i>
+                    <span
+                      >Suporte por Email: Envie-nos um email para
+                      info@startupboost.pt.</span
+                    >
+                  </li>
+                  <li data-aos="fade-up" data-aos-delay="500">
+                    <i class="bi bi-phone-fill"></i>
+                    <span
+                      >Contacte-nos por Telefone: Ligue para +351 xxx xxx
+                      xxx.</span
+                    >
+                  </li>
+                </ul>
+                <p>
+                  Acreditamos que uma comunicação clara e eficiente é a chave
+                  para o sucesso. Não hesite em nos contactar!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact-form" class="contact-info-section section">
+        <div class="container">
+          <div class="section-title" data-aos="fade-up">
+            <h2>Envie-nos uma Mensagem</h2>
+            <p>
+              Preencha o formulário abaixo e entraremos em contacto consigo o
+              mais breve possível.
+            </p>
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+              <form
+                action="forms/contact.php"
+                method="post"
+                role="form"
+                class="php-email-form"
+              >
+                <div class="row">
+                  <div class="col-md-6 form-group">
+                    <input
+                      type="text"
+                      name="name"
+                      class="form-control"
+                      id="name"
+                      placeholder="Seu Nome"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6 form-group mt-3 mt-md-0">
+                    <input
+                      type="email"
+                      class="form-control"
+                      name="email"
+                      id="email"
+                      placeholder="Seu Email"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="form-group mt-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="subject"
+                    id="subject"
+                    placeholder="Assunto"
+                    required
+                  />
+                </div>
+                <div class="form-group mt-3">
+                  <textarea
+                    class="form-control"
+                    name="message"
+                    rows="5"
+                    placeholder="Mensagem"
+                    required
+                  ></textarea>
+                </div>
+                <div class="my-3">
+                  <div class="loading">A carregar</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">
+                    Sua mensagem foi enviada. Obrigado!
+                  </div>
+                </div>
+                <div class="text-center">
+                  <button type="submit">Enviar Mensagem</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="localizacao" class="call-to-action">
+        <img
+          src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1920&h=600&fit=crop"
+          alt="Escritório moderno e localização"
+        />
+        <div class="container" data-aos="zoom-out" data-aos-duration="800">
+          <h3>Visite-nos ou Encontre-nos Online</h3>
+          <p>
+            O nosso escritório está localizado em Pinhal Novo, Setúbal. Sinta-se
+            à vontade para nos visitar ou explorar mais sobre a nossa atuação.
+          </p>
+          <a
+            class="cta-btn"
+            href="https://maps.app.goo.gl/YourGoogleMapsLink"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Ver no Mapa</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-6">
+            <h4>StartBoost</h4>
+            <p>
+              Plataforma digital completa para incubação, aceleração e gestão
+              contábil-fiscal de startups. Conectamos empreendedores ao sucesso.
+            </p>
+            <div class="social-links mt-3">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6 footer-links">
+            <h4>Links Úteis</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="visao.html">Visão</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="sobrenos.html">Sobre Nós</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="servicos.html">Serviços</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="equipa.html">Equipa</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="planos.html">Planos</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="contactos.html">Contactos</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4>Serviços</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#">Incubação Digital</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#">Gestão Contábil</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i> <a href="#">Matchmaking</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i> <a href="#">Mentoria</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#">Coworking Virtual</a>
+              </li>
+            </ul>
+          </div>
+          <div
+            class="col-lg-3 col-md-6 footer-contact text-center text-md-start"
+          >
+            <h4>Contactos</h4>
+            <p>
+              <i class="bi bi-geo-alt"></i> Pinhal Novo, Setúbal, Portugal<br /><br />
+              <i class="bi bi-envelope"></i> info@startupboost.pt<br /><br />
+              <i class="bi bi-phone"></i> +351 xxx xxx xxx<br />
+            </p>
+          </div>
+        </div>
+        <hr class="my-4" />
+        <div class="text-center">
+          <p>&copy; 2025 StartBoost. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <script>
+      // Initialize AOS
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100,
+      });
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute("href");
+
+          // If the link points to a section on the current page, scroll smoothly
+          if (targetId.startsWith("#") && document.querySelector(targetId)) {
+            document.querySelector(targetId).scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          } else {
+            // If the link points to a section on another page (e.g., index.html#equipa)
+            // Navigate to the page first, then the browser will handle the scroll
+            window.location.href = this.href;
+          }
+        });
+      });
+
+      // Header scroll effect
+      window.addEventListener("scroll", function () {
+        const header = document.querySelector(".header");
+        if (window.scrollY > 100) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      // Mobile menu toggle
+      const mobileNavToggle = document.querySelector(".mobile-nav-toggle");
+      const navmenu = document.querySelector(".navmenu");
+
+      mobileNavToggle.addEventListener("click", function () {
+        navmenu.classList.toggle("active");
+        this.classList.toggle("bi-list");
+        this.classList.toggle("bi-x");
+      });
+
+      // Close mobile menu on link click
+      document.querySelectorAll(".navmenu a").forEach((link) => {
+        link.addEventListener("click", () => {
+          if (navmenu.classList.contains("active")) {
+            navmenu.classList.remove("active");
+            mobileNavToggle.classList.remove("bi-x");
+            mobileNavToggle.classList.add("bi-list");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

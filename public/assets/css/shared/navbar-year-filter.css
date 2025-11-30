@@ -1,0 +1,48 @@
+/**
+ * Navbar Year Filter Component Styles
+ */
+
+.year-filter-option.active {
+  background-color: var(--tblr-primary);
+  color: white !important;
+}
+
+.year-filter-option.active i {
+  color: white !important;
+}
+
+#year-display-btn {
+  border-color: rgba(32, 107, 196, 0.2);
+  color: var(--tblr-body-color);
+  min-width: 130px;
+}
+
+#year-display-btn:hover {
+  background-color: rgba(32, 107, 196, 0.05);
+  border-color: var(--tblr-primary);
+}
+
+#current-year-display {
+  color: var(--tblr-primary);
+  font-size: 0.95rem;
+}
+
+#year-filter-dropdown {
+  min-width: 200px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+}
+
+@keyframes rotating {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.rotating {
+  animation: rotating 1s linear infinite;
+}

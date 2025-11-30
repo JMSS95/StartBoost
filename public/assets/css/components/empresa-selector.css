@@ -1,0 +1,44 @@
+/* Empresa Selector Component - Estilos */
+
+/* Avatar do seletor de empresa - azul */
+.avatar.avatar-empresa-selector {
+  background-color: #206bc4 !important;
+  color: white !important;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Dropdown menu com largura mínima */
+.empresa-selector-dropdown {
+  min-width: 320px;
+}
+
+/* Estilo do dropdown ativo */
+#empresa-selector-container .dropdown-item.active {
+  background-color: var(--tblr-primary-lt);
+  color: var(--tblr-primary);
+}
+
+#empresa-selector-container .dropdown-item:not(.disabled):hover {
+  background-color: var(--tblr-hover-bg);
+}
+
+#empresa-selector-container .nav-link:hover {
+  background-color: var(--tblr-hover-bg);
+  border-radius: var(--tblr-border-radius);
+}
+
+#empresa-selector-container .dropdown-header {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--tblr-border-color);
+}
+
+#empresa-selector-container .dropdown-header small {
+  display: block;
+  margin-top: 0.25rem;
+}

@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>StartBoost - Sobre Nós</title>
+    <meta
+      name="description"
+      content="Conheça a StartBoost: a nossa história, valores e como nos dedicamos a impulsionar startups e pequenas empresas."
+    />
+    <meta
+      name="keywords"
+      content="sobre nós, história, valores, equipa, startupboost, empreendedorismo, inovação, Portugal"
+    />
+
+    <link href="assets/img/favicon.png" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --primary-color: #007bff; /* Azul para destaque */
+        --secondary-color: #6c757d; /* Cinzento para texto secundário */
+        --accent-color: #28a745; /* Verde para botões de ação */
+        --light-bg: #f8f9fa; /* Fundo claro */
+        --dark-bg: #212529; /* Fundo escuro (ex: footer) */
+        --text-color: #333; /* Cor padrão do texto */
+        --light-text: #f8f9fa; /* Texto claro em fundos escuros */
+      }
+
+      body {
+        font-family: "Roboto", sans-serif;
+        color: var(--text-color);
+        line-height: 1.6;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Montserrat", sans-serif;
+        color: var(--text-color);
+        font-weight: 700;
+      }
+
+      a {
+        color: var(--primary-color);
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+      }
+
+      a:hover {
+        color: var(--primary-color);
+        text-decoration: underline;
+      }
+
+      /* Header */
+      .header {
+        background-color: #fff;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+        padding: 15px 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .header.scrolled {
+        background-color: rgba(255, 255, 255, 0.95);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      .header .logo h1 {
+        font-size: 2rem;
+        margin: 0;
+        font-weight: 800;
+        color: var(--text-color);
+        line-height: 1;
+      }
+
+      .header .logo i {
+        margin-right: 10px;
+      }
+
+      .header .navmenu ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+      }
+
+      .header .navmenu li {
+        position: relative;
+      }
+
+      .header .navmenu a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 15px;
+        font-family: "Raleway", sans-serif;
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--text-color);
+        white-space: nowrap;
+        transition: 0.3s;
+        position: relative;
+      }
+
+      .header .navmenu a::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        background: var(--primary-color);
+        bottom: 5px;
+        left: 15px;
+        transition: width 0.3s ease;
+      }
+
+      .header .navmenu a:hover::after,
+      .header .navmenu .active::after {
+        width: calc(100% - 30px);
+      }
+
+      .header .navmenu a:hover,
+      .header .navmenu .active {
+        color: var(--primary-color);
+      }
+
+      /* Mobile Nav Toggle (for JavaScript) */
+      .mobile-nav-toggle {
+        color: var(--text-color);
+        font-size: 1.8rem;
+        cursor: pointer;
+        display: none; /* Hidden by default, shown via media query */
+      }
+
+      @media (max-width: 991px) {
+        .header .navmenu {
+          display: none;
+        }
+        .mobile-nav-toggle {
+          display: block;
+        }
+        .header .navmenu.active {
+          display: block;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          width: 100%;
+          background: #fff;
+          box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+          padding: 15px 0;
+          border-top: 1px solid #eee;
+        }
+        .header .navmenu.active ul {
+          flex-direction: column;
+          text-align: center;
+        }
+        .header .navmenu.active li {
+          margin: 10px 0;
+        }
+        .header .navmenu.active a::after {
+          left: 50%;
+          transform: translateX(-50%);
+        }
+      }
+
+      /* Page Hero Section */
+      .page-hero {
+        background-color: var(--primary-color);
+        color: var(--light-text);
+        padding: 150px 0 80px 0; /* Ajustado para mais espaço no topo por causa do header fixo */
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40vh; /* Altura mínima para impacto */
+      }
+
+      .page-hero-content {
+        z-index: 10;
+      }
+
+      .page-hero-content h1 {
+        font-size: 3.5rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: var(--light-text);
+      }
+
+      .page-hero-content p {
+        font-size: 1.25rem;
+        max-width: 700px;
+        margin: 0 auto;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      /* Sections */
+      .section {
+        padding: 80px 0;
+        overflow: hidden;
+      }
+
+      .section-title {
+        text-align: center;
+        padding-bottom: 30px;
+      }
+
+      .section-title h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        position: relative;
+        display: inline-block;
+      }
+
+      .section-title h2::after {
+        content: "";
+        position: absolute;
+        width: 80px;
+        height: 4px;
+        background: var(--primary-color);
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 2px;
+      }
+
+      .section-title p {
+        font-size: 1.1rem;
+        color: var(--secondary-color);
+        margin-bottom: 0;
+      }
+
+      /* About Section */
+      .about .img-fluid {
+        border-radius: 10px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        transition: all 0.5s ease;
+      }
+
+      .about .img-fluid:hover {
+        transform: scale(1.01);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      .about .content h3 {
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: var(--text-color);
+      }
+
+      .about .content p {
+        color: var(--secondary-color);
+        margin-bottom: 15px;
+      }
+
+      .about .content ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .about .content ul li {
+        padding-left: 0;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: flex-start;
+        color: var(--text-color);
+      }
+
+      .about .content ul li i {
+        color: var(--primary-color);
+        font-size: 1.2rem;
+        margin-right: 10px;
+        margin-top: 4px;
+        flex-shrink: 0; /* Previne o ícone de encolher */
+      }
+
+      .about .content ul li span {
+        font-weight: 500;
+        color: var(--text-color);
+      }
+
+      /* Our Values Section */
+      .our-values {
+        background-color: var(--light-bg);
+      }
+
+      .our-values .value-item {
+        background: #fff;
+        padding: 40px 30px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease-in-out;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .our-values .value-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      .our-values .value-item i {
+        font-size: 3rem;
+        color: var(--primary-color);
+        margin-bottom: 20px;
+        transition: transform 0.3s ease-in-out;
+      }
+
+      .our-values .value-item:hover i {
+        transform: translateY(-8px);
+      }
+
+      .our-values .value-item h3 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 15px;
+        color: var(--text-color);
+      }
+
+      .our-values .value-item p {
+        font-size: 0.95rem;
+        color: var(--secondary-color);
+      }
+
+      /* Call to Action */
+      .call-to-action {
+        position: relative;
+        padding: 100px 0;
+        text-align: center;
+        color: var(--light-text);
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .call-to-action img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+      }
+
+      .call-to-action::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6); /* Overlay */
+        z-index: 2;
+      }
+
+      .call-to-action .container {
+        position: relative;
+        z-index: 3;
+      }
+
+      .call-to-action h3 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: var(--light-text);
+      }
+
+      .call-to-action p {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .call-to-action .cta-btn {
+        display: inline-block;
+        background: var(--accent-color);
+        color: #fff;
+        padding: 12px 35px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease-in-out;
+        border: 2px solid var(--accent-color);
+        font-size: 1.1rem;
+      }
+
+      .call-to-action .cta-btn:hover {
+        background: transparent;
+        color: var(--accent-color);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 255, 0, 0.2);
+      }
+
+      /* Footer */
+      .footer {
+        background-color: var(--dark-bg);
+        color: var(--light-text);
+        padding: 60px 0;
+        font-size: 0.9rem;
+      }
+
+      .footer h4 {
+        color: #fff;
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 25px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .footer p {
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      .footer ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer ul li {
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+      }
+
+      .footer ul li i {
+        margin-right: 8px;
+        color: var(--primary-color);
+      }
+
+      .footer ul li a {
+        color: rgba(255, 255, 255, 0.7);
+        text-decoration: none;
+        transition: color 0.3s ease-in-out;
+      }
+
+      .footer ul li a:hover {
+        color: var(--primary-color);
+      }
+
+      .footer .social-links a {
+        color: var(--light-text);
+        background: rgba(255, 255, 255, 0.1);
+        margin-right: 10px;
+        border-radius: 50%;
+        width: 36px;
+        height: 36px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease-in-out;
+        font-size: 1.1rem;
+      }
+
+      .footer .social-links a:hover {
+        background: var(--primary-color);
+        color: #fff;
+      }
+
+      .footer hr {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .footer .text-center {
+        color: rgba(255, 255, 255, 0.6);
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between py-3">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <i
+              class="bi bi-rocket-takeoff"
+              style="font-size: 2rem; color: var(--primary-color)"
+            ></i>
+            <h1>StartBoost</h1>
+          </a>
+
+          <nav class="navmenu">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="visao.html">Visão</a></li>
+              <li><a href="sobrenos.html" class="active">Sobre Nós</a></li>
+              <li><a href="servicos.html">Serviços</a></li>
+              <li><a href="equipa.html">Equipa</a></li>
+              <li><a href="planos.html">Planos e Preços</a></li>
+              <li><a href="contactos.html">Contactos</a></li>
+              <li><a href="../../app/views/auth/login.php">Login</a></li>
+            </ul>
+          </nav>
+          <i class="mobile-nav-toggle bi bi-list"></i>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div
+            class="page-hero-content"
+            data-aos="fade-up"
+            data-aos-duration="800"
+          >
+            <h1>Sobre Nós</h1>
+            <p>
+              Conheça a StartBoost: a nossa história, valores e a nossa
+              dedicação em impulsionar o seu sucesso.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="container">
+          <div class="row gy-4 align-items-center">
+            <div class="col-lg-5" data-aos="fade-right" data-aos-delay="100">
+              <img
+                src="src/img/DD_image_1_web.avif"
+                class="img-fluid"
+                alt="Equipa a colaborar num escritório moderno"
+              />
+            </div>
+            <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
+              <div class="content">
+                <h3>
+                  A Nossa História na StartBoost: Impulsionando o
+                  Empreendedorismo em Portugal
+                </h3>
+                <p>
+                  A StartBoost nasceu da paixão por impulsionar o
+                  empreendedorismo e a inovação em Portugal, compreendendo os
+                  desafios de gestão e acesso a apoio técnico e financeiro. Por
+                  isso, criámos um ecossistema 100% digital que apoia o seu
+                  negócio em todas as fases.
+                </p>
+                <p>
+                  A nossa plataforma é um motor de crescimento sustentável,
+                  oferecendo infraestrutura digital acessível, escalável e
+                  focada nos pilares essenciais:
+                </p>
+                <ul>
+                  <li data-aos="fade-up" data-aos-delay="300">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span
+                      >Incubação e Aceleração Empresarial Remota: Ambiente
+                      virtual flexível para o crescimento da sua empresa.</span
+                    >
+                  </li>
+                  <li data-aos="fade-up" data-aos-delay="400">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span
+                      >Gestão Contabilística Automatizada e Eficiente:
+                      Ferramentas automatizadas para simplificar obrigações
+                      fiscais e otimizar finanças.</span
+                    >
+                  </li>
+                  <li data-aos="fade-up" data-aos-delay="500">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span
+                      >Conexões Estratégicas e Matchmaking Inteligente: Ligação
+                      entre startups, mentores, investidores e empresas para
+                      parcerias.</span
+                    >
+                  </li>
+                  <li data-aos="fade-up" data-aos-delay="600">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span
+                      >Promoção de Literacia e Gestão Empresarial: Recursos para
+                      melhorar literacia financeira, gestão, marketing e
+                      branding.</span
+                    >
+                  </li>
+                </ul>
+                <p>
+                  Acreditamos que cada grande empresa começa com uma pequena
+                  ideia. A nossa missão é transformar essas ideias em sucesso
+                  com gestão inteligente, automatizada e baseada em dados. A
+                  StartBoost é um ecossistema completo que o capacita para
+                  prosperar no mercado atual.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="our-values" class="our-values section">
+        <div class="container">
+          <div class="section-title" data-aos="fade-up">
+            <h2>Os Nossos Valores</h2>
+            <p>
+              Os princípios que guiam a nossa dedicação e compromisso com o
+              sucesso dos nossos clientes.
+            </p>
+          </div>
+
+          <div class="row gy-4">
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="value-item">
+                <i class="bi bi-lightbulb-fill"></i>
+                <h3>Inovação Contínua</h3>
+                <p>
+                  Estamos sempre à procura de novas abordagens e tecnologias
+                  para otimizar os seus processos e resultados.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="value-item">
+                <i class="bi bi-people-fill"></i>
+                <h3>Colaboração e Parceria</h3>
+                <p>
+                  Construímos relações sólidas e de confiança, trabalhando lado
+                  a lado para alcançar objetivos comuns.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <div class="value-item">
+                <i class="bi bi-trophy-fill"></i>
+                <h3>Excelência e Compromisso</h3>
+                <p>
+                  Aspiramos à excelência em tudo o que fazemos, garantindo a
+                  máxima qualidade e dedicação aos nossos serviços.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="400"
+            >
+              <div class="value-item">
+                <i class="bi bi-shield-fill-check"></i>
+                <h3>Integridade e Transparência</h3>
+                <p>
+                  Atuamos com a máxima honestidade e clareza, construindo uma
+                  base de confiança inabalável.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="500"
+            >
+              <div class="value-item">
+                <i class="bi bi-graph-up-arrow"></i>
+                <h3>Foco no Crescimento</h3>
+                <p>
+                  Ajudamos o seu negócio a prosperar e a atingir novos patamares
+                  de sucesso.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="600"
+            >
+              <div class="value-item">
+                <i class="bi bi-heart-fill"></i>
+                <h3>Paixão pelo Empreendedorismo</h3>
+                <p>
+                  Somos movidos pela sua paixão e visão, dedicando-nos a cada
+                  projeto com entusiasmo.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="call-to-action" class="call-to-action section">
+        <img
+          src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1920&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Fundo de Chamada para Ação: Pessoas a trabalhar colaborativamente"
+          data-aos="fade-in"
+          data-aos-duration="1200"
+        />
+        <div class="container">
+          <div
+            class="row justify-content-center"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
+            <div class="col-xl-10">
+              <div class="text-center">
+                <h3>Pronto para Alavancar o Seu Negócio?</h3>
+                <p>
+                  Contacte-nos hoje e descubra como a StartBoost pode
+                  transformar a sua visão em realidade e impulsionar o seu
+                  sucesso.
+                </p>
+                <a class="cta-btn" href="contactos.html">Contacte-nos</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-6">
+            <h4>StartBoost</h4>
+            <p>
+              Plataforma digital completa para incubação, aceleração e gestão
+              contábil-fiscal de startups. Conectamos empreendedores ao sucesso.
+            </p>
+            <div class="social-links mt-3">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6 footer-links">
+            <h4>Links Úteis</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="visao.html">Visão</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="sobrenos.html">Sobre Nós</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="servicos.html">Serviços</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="equipa.html">Equipa</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="planos-e-precos.html">Planos</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="contactos.html">Contactos</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4>Serviços</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#">Incubação Digital</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#">Gestão Contábil</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i> <a href="#">Matchmaking</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i> <a href="#">Mentoria</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#">Coworking Virtual</a>
+              </li>
+            </ul>
+          </div>
+          <div
+            class="col-lg-3 col-md-6 footer-contact text-center text-md-start"
+          >
+            <h4>Contactos</h4>
+            <p>
+              <i class="bi bi-geo-alt"></i> Pinhal Novo, Setúbal, Portugal<br /><br />
+              <i class="bi bi-envelope"></i> info@startupboost.pt<br /><br />
+              <i class="bi bi-phone"></i> +351 xxx xxx xxx<br />
+            </p>
+          </div>
+        </div>
+        <hr class="my-4" />
+        <div class="text-center">
+          <p>&copy; 2025 StartBoost. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <script>
+      // Initialize AOS
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100,
+      });
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute("href");
+
+          // If the link points to a section on the current page, scroll smoothly
+          if (targetId.startsWith("#") && document.querySelector(targetId)) {
+            document.querySelector(targetId).scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          } else {
+            // If the link points to a section on another page (e.g., index.html#equipa)
+            // Navigate to the page first, then the browser will handle the scroll
+            window.location.href = this.href;
+          }
+        });
+      });
+
+      // Header scroll effect
+      window.addEventListener("scroll", function () {
+        const header = document.querySelector(".header");
+        if (window.scrollY > 100) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      // Mobile menu toggle
+      const mobileNavToggle = document.querySelector(".mobile-nav-toggle");
+      const navmenu = document.querySelector(".navmenu");
+
+      if (mobileNavToggle) {
+        mobileNavToggle.addEventListener("click", function () {
+          navmenu.classList.toggle("active");
+          this.classList.toggle("bi-list");
+          this.classList.toggle("bi-x");
+          document.body.classList.toggle("mobile-nav-active"); // Adiciona classe para desativar scroll do body
+        });
+      }
+
+      // Close mobile menu when a link is clicked
+      document.querySelectorAll(".navmenu a").forEach((link) => {
+        link.addEventListener("click", () => {
+          if (navmenu.classList.contains("active")) {
+            navmenu.classList.remove("active");
+            mobileNavToggle.classList.add("bi-list");
+            mobileNavToggle.classList.remove("bi-x");
+            document.body.classList.remove("mobile-nav-active");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

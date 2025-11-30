@@ -1,0 +1,33 @@
+# API Routing System - .htaccess
+# FASE B: Redirecionar TODAS requisi??es para o index.php (front controller)
+
+# Ativar Rewrite Engine
+RewriteEngine On
+
+# N?o reescrever se ficheiro existe
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# N?o reescrever se diret?rio existe
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirecionar TUDO para index.php
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+# CORS Headers
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, POST, PUT, DELETE, PATCH, OPTIONS"
+    Header set Access-Control-Allow-Headers "Content-Type, Authorization, X-Requested-With"
+    Header set Access-Control-Allow-Credentials "true"
+    Header set Access-Control-Max-Age "86400"
+</IfModule>
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Desabilitar listagem de diret?rios
+Options -Indexes

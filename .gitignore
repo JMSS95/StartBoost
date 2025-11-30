@@ -1,0 +1,45 @@
+# Environment
+.env
+.env.local
+
+# Vendor
+/vendor/
+/node_modules/
+
+# Storage
+/storage/logs/*.log
+/storage/cache/*
+!/storage/cache/.gitkeep
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+
+# Uploads públicos (considerar)
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database dumps temporários
+*.sql.gz
+*.sql.zip
+
+# Backups
+*_backup_*
+
+# Pastas antigas (após confirmação)
+/app/controller/
+/app/model/
+/app/css/
+/app/js/
+/app/Login/
+/app/uploads/
+/app/ics/

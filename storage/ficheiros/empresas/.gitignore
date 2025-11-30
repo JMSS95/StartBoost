@@ -1,0 +1,4 @@
+# Ignorar uploads mas manter estrutura
+*
+!.gitignore
+!.htaccess

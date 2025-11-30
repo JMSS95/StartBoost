@@ -1,0 +1,93 @@
+/* Admin Logs - Estilos */
+
+.log-badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  color: white;
+  text-transform: uppercase;
+}
+
+/* Tipos de log - cores específicas */
+.log-badge.login {
+  background-color: #2fb344; /* Verde - login bem-sucedido */
+}
+
+.log-badge.logout {
+  background-color: #4299e1; /* Azul claro - logout */
+}
+
+.log-badge.info {
+  background-color: #206bc4; /* Azul */
+}
+
+.log-badge.success {
+  background-color: #2fb344; /* Verde */
+}
+
+.log-badge.warning {
+  background-color: #f59f00; /* Laranja */
+}
+
+.log-badge.error {
+  background-color: #d63939; /* Vermelho */
+}
+
+.log-badge.upload {
+  background-color: #7c3aed; /* Roxo */
+}
+
+.log-badge.registro {
+  background-color: #0891b2; /* Ciano */
+}
+
+.log-badge.edit {
+  background-color: #f59f00; /* Laranja */
+}
+
+.log-badge.delete {
+  background-color: #dc2626; /* Vermelho escuro */
+}
+
+.log-badge.acesso_negado {
+  background-color: #991b1b; /* Vermelho muito escuro */
+}
+
+/* Tipo vazio (fallback) */
+.log-badge:not([class*=" "]) {
+  background-color: #64748b; /* Cinza */
+}
+
+/* Garantir que badges de utilizador têm texto branco */
+.badge {
+  color: white !important;
+}
+
+/* Ajustar cores de badges para melhor contraste */
+.badge.bg-danger {
+  background-color: #d63939 !important;
+}
+
+.badge.bg-warning {
+  background-color: #f59f00 !important;
+}
+
+/* Avatar pequeno no header */
+.avatar.avatar-header-sm {
+  background-color: #d63939 !important;
+  color: white !important;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Dropdown menu com z-index fixo */
+.dropdown-menu-admin {
+  position: absolute;
+  z-index: 1050;
+}

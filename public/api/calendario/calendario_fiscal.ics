@@ -1,0 +1,3999 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+METHOD:PUBLISH
+
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS
+UID:687df11dde5038.39975278
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 37, por transmissão eletrónica de dados, pelas instituições de crédito, cooperativas de habitação, empresas de seguros, empresas gestoras de fundos e outros regimes complementares referidos no artigo 16.º e 21.º do Estatuto dos Benefícios Fiscais.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 44, por transmissão eletrónica de dados ou em suporte de papel pelos sujeitos passivos de IRS com rendimentos da categoria F que estejam dispensados e não tenham optado pela emissão de recibos de rendas eletrónicos e ainda as entidades a que se refere o n.º 7 do artigo 78.º-E do CIRS.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 45, por transmissão eletrónica de dados pelas entidades que prestem serviços de saúde previstos nos n.ºs 2 e 3 do artigo 78.º-C do CIRS, caso as entidades não estejam obrigadas à emissão de faturas ou estando dispensadas não as tenham emitido.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 46, por transmissão eletrónica de dados, pelas entidades que prestem serviços de educação e formação previstos nos n.ºs 5 e 6 do artigo 78.º-D do CIRS caso as entidades não estejam obrigadas à emissão de faturas ou estando dispensadas não as tenham emitido.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 47, por transmissão eletrónica de dados, pelas entidades que recebam valores relativos a encargos com lares previstos nos n.ºs 3 e 4 do artigo 84.º do CIRS caso as entidades não estejam obrigadas à emissão de faturas ou estando dispensadas não as tenham emitido.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Opção pelo Regime Forfetário dos produtores agrícolas.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração de alterações, pelos sujeitos passivos que, estando no regime de isenção do artigo 53.º, tenham no ano anterior ultrapassado os limites nele estabelecido.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração de alterações pelos sujeitos passivos que, estando no regime dos pequenos retalhistas do artigo 60.º, tenham no ano anterior ultrapassado os volumes de compras nele estabelecidos.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Opção pela periodicidade mensal pelos sujeitos passivos abrangidos pela periodicidade trimestral.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Trimestral pelos Trabalhadores Independentes referente aos rendimentos obtidos em outubro, novembro e dezembro do ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de janeiro 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS / IRC
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, do inventário relativo ao último dia do ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20250115
+DTEND;TZID=Europe/Lisbon:20250115
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250210
+DTEND;TZID=Europe/Lisbon:20250220
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / SS
+DTSTART;TZID=Europe/Lisbon:20250210
+DTEND;TZID=Europe/Lisbon:20250210
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250205
+DTEND;TZID=Europe/Lisbon:20250205
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20250217
+DTEND;TZID=Europe/Lisbon:20250217
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250217
+DTEND;TZID=Europe/Lisbon:20250217
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia AIMI
+DTSTART;TZID=Europe/Lisbon:20250217
+DTEND;TZID=Europe/Lisbon:20250217
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, da titularidade dos prédios que integram a comunhão de bens dos sujeitos passivos casados - bens comuns -, não refletidos na matriz, tendo em vista a atualização matricial com efeitos a 1 de janeiro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:AIMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20250221
+DTEND;TZID=Europe/Lisbon:20250221
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250217
+DTEND;TZID=Europe/Lisbon:20250217
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Consulta e atualização, por transmissão eletrónica, dos dados relativos à composição do agregado familiar e outros elementos pessoais relevantes.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250217
+DTEND;TZID=Europe/Lisbon:20250217
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação de frequência de estabelecimentos de ensino de dependente com rendimentos
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração de alterações, por transmissão eletrónica de dados, para opção ou renúncia pela não concorrência para a determinação do lucro tributável dos lucros e prejuízos imputáveis a estabelecimento estável situado fora do território português.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:AIMI
+DTSTART;TZID=Europe/Lisbon:20250301
+DTEND;TZID=Europe/Lisbon:20250331
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega pela herança indivisa, através do cabeça-de-casal, da declaração identificando todos os herdeiros e as suas quotas, caso pretenda afastar a equiparação da herança a pessoa coletiva, para efeitos do Adicional ao Imposto Municipal sobre Imóveis (AIMI), conforme previsto no artigo 135.º-E do Código do IMI.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:AIMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio, por transmissão eletrónica de dados do pedido de compensação forfetária pelos sujeitos passivos de imposto que optaram pelo regime previsto nos artigos 59.º-A a 59.º-E do CIVA, relativamente às operações nele abrangidas e efetuadas no ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Modelo 1074, em triplicado, donde constarão as aquisições efetuadas durante o ano anterior pelos retalhistas sujeitos ao regime de tributação previsto no artigo 60.º do CIVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20250301
+DTEND;TZID=Europe/Lisbon:20250331
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de março 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250410
+DTEND;TZID=Europe/Lisbon:20250421
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / SS
+DTSTART;TZID=Europe/Lisbon:20250410
+DTEND;TZID=Europe/Lisbon:20250410
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250407
+DTEND;TZID=Europe/Lisbon:20250407
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20250415
+DTEND;TZID=Europe/Lisbon:20250415
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250415
+DTEND;TZID=Europe/Lisbon:20250415
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMI
+DTSTART;TZID=Europe/Lisbon:20250415
+DTEND;TZID=Europe/Lisbon:20250415
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 2, por transmissão eletrónica de dados, por parte das entidades fornecedoras de água, energia e do serviço fixo de telefones, dos contratos celebrados com os seus clientes, bem como as suas alterações, que se tenham verificado no trimestre anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMT
+DTSTART;TZID=Europe/Lisbon:20250415
+DTEND;TZID=Europe/Lisbon:20250415
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio por transmissão eletrónica de dados de relação pelos serviços competentes do Ministério dos Negócios Estrangeiros, comprovativo de transmissão de imóveis situados em Portugal, operada no estrangeiro e legalizados no trimestre anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMT
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250421
+DTEND;TZID=Europe/Lisbon:20250421
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em fevereiro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250421
+DTEND;TZID=Europe/Lisbon:20250421
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250421
+DTEND;TZID=Europe/Lisbon:20250421
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal trimestral que tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membro, no trimestre anterior, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA e o montante das transmissões intracomunitárias a incluir não tenha excedido € 50.000 no trimestre em curso ou em qualquer um dos 4 trimestres anteriores.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20250421
+DTEND;TZID=Europe/Lisbon:20250421
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20250421
+DTEND;TZID=Europe/Lisbon:20250421
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20250422
+DTEND;TZID=Europe/Lisbon:20250422
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250721
+DTEND;TZID=Europe/Lisbon:20250721
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal trimestral que tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membro, no trimestre anterior, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA e o montante das transmissões intracomunitárias a incluir não tenha excedido € 50.000 no trimestre em curso ou em qualquer um dos 4 trimestres anteriores.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20250721
+DTEND;TZID=Europe/Lisbon:20250721
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20250721
+DTEND;TZID=Europe/Lisbon:20250721
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250721
+DTEND;TZID=Europe/Lisbon:20250721
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento por conta em IRS - categoria B
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20250721
+DTEND;TZID=Europe/Lisbon:20250721
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250731
+DTEND;TZID=Europe/Lisbon:20250731
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de maio.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250731
+DTEND;TZID=Europe/Lisbon:20250731
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 31, por transmissão eletrónica de dados, pelas entidades devedoras dos rendimentos sujeitos a retenção na fonte a taxas liberatórias (artigo 71.º do CIRS) cujos titulares beneficiem de isenção, dispensa de retenção ou redução de taxa e sejam residentes em território português.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250731
+DTEND;TZID=Europe/Lisbon:20250731
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 33, por transmissão eletrónica de dados, pelas entidades registadoras ou depositárias de valores mobiliários.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250731
+DTEND;TZID=Europe/Lisbon:20250731
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 34, por transmissão eletrónica de dados, pelas entidades emitentes de valores mobiliários sujeitos a registo ou depósito em Portugal.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC
+DTSTART;TZID=Europe/Lisbon:20250731
+DTEND;TZID=Europe/Lisbon:20250731
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 40, por transmissão eletrónica de dados, pelas instituições de crédito e sociedades financeiras e as demais entidades que prestem serviços de pagamento, relativamente ao valor dos fluxos de pagamentos efetuados, no ano civil anterior, através de cartões de crédito e de débito ou por outros meios de pagamento eletrónico, por sujeitos passivos de IRS ou IRC.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia SS
+DTSTART;TZID=Europe/Lisbon:20250731
+DTEND;TZID=Europe/Lisbon:20250731
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Trimestral pelos Trabalhadores Independentes referente aos rendimentos obtidos em abril, maio e junho.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC
+DTSTART;TZID=Europe/Lisbon:20250731
+DTEND;TZID=Europe/Lisbon:20250731
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento por conta e Pagamento adicional por conta (se aplicável) em IRC
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IFR
+DTSTART;TZID=Europe/Lisbon:20250731
+DTEND;TZID=Europe/Lisbon:20250731
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação da IFR ¿ Informação Financeira de Residentes, pelas instituições financeiras à AT das informações relativas às contas financeiras por si mantidas cujo saldo ou valor agregado, no final do ano civil, exceda € 50.000, cujos titulares ou beneficiários sejam residentes em território nacional. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IFR
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20250701
+DTEND;TZID=Europe/Lisbon:20250731
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de julho 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20250715
+DTEND;TZID=Europe/Lisbon:20250715
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250810
+DTEND;TZID=Europe/Lisbon:20250831
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia SS
+DTSTART;TZID=Europe/Lisbon:20250825
+DTEND;TZID=Europe/Lisbon:20250825
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações à SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC
+DTSTART;TZID=Europe/Lisbon:20250831
+DTEND;TZID=Europe/Lisbon:20250831
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações à AT, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250831
+DTEND;TZID=Europe/Lisbon:20250831
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20250831
+DTEND;TZID=Europe/Lisbon:20250831
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250831
+DTEND;TZID=Europe/Lisbon:20250831
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250831
+DTEND;TZID=Europe/Lisbon:20250831
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Modelo P2 ou da guia Modelo 1074, pelos retalhistas sujeitos ao regime de tributação previsto no artigo 60.º do CIVA, consoante haja, ou não, imposto a pagar, relativo ao 2.º trimestre.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20250822
+DTEND;TZID=Europe/Lisbon:20250822
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20250831
+DTEND;TZID=Europe/Lisbon:20250831
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251020
+DTEND;TZID=Europe/Lisbon:20251020
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251020
+DTEND;TZID=Europe/Lisbon:20251020
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal trimestral que tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membro, no trimestre anterior, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA e o montante das transmissões intracomunitárias a incluir não tenha excedido € 50.000 no trimestre em curso ou em qualquer um dos 4 trimestres anteriores.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20251020
+DTEND;TZID=Europe/Lisbon:20251020
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20251020
+DTEND;TZID=Europe/Lisbon:20251020
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20251021
+DTEND;TZID=Europe/Lisbon:20251021
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20251031
+DTEND;TZID=Europe/Lisbon:20251031
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de agosto.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20251001
+DTEND;TZID=Europe/Lisbon:20251031
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Opção pelo regime de contabilidade de caixa em sede de IVA (regime de IVA de caixa)
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia SS
+DTSTART;TZID=Europe/Lisbon:20251031
+DTEND;TZID=Europe/Lisbon:20251031
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Trimestral pelos Trabalhadores Independentes referente aos rendimentos obtidos em julho, agosto e setembro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20251001
+DTEND;TZID=Europe/Lisbon:20251031
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de outubro 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20251015
+DTEND;TZID=Europe/Lisbon:20251015
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20251110
+DTEND;TZID=Europe/Lisbon:20251120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / SS
+DTSTART;TZID=Europe/Lisbon:20251110
+DTEND;TZID=Europe/Lisbon:20251110
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251120
+DTEND;TZID=Europe/Lisbon:20251120
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em setembro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20251105
+DTEND;TZID=Europe/Lisbon:20251105
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRC
+DTSTART;TZID=Europe/Lisbon:20250301
+DTEND;TZID=Europe/Lisbon:20250630
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração periódica de rendimentos Modelo 22, por transmissão eletrónica de dados, pelas entidades sujeitas a IRC, cujo período de tributação seja coincidente com o ano civil.  - Despacho SEAF n.º 2/2025 - XXV, de 09/06
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250428
+DTEND;TZID=Europe/Lisbon:20250428
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em fevereiro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20250401
+DTEND;TZID=Europe/Lisbon:20250430
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de abril 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia SS
+DTSTART;TZID=Europe/Lisbon:20250430
+DTEND;TZID=Europe/Lisbon:20250430
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Trimestral pelos Trabalhadores Independentes referente aos rendimentos obtidos em janeiro, fevereiro e março.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250430
+DTEND;TZID=Europe/Lisbon:20250430
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de fevereiro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia AIMI
+DTSTART;TZID=Europe/Lisbon:20250430
+DTEND;TZID=Europe/Lisbon:20250430
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega por cada um dos herdeiros da declaração confirmando as respetivas quotas na herança indivisa, declaradas pelo cabeça-de-casal, caso pretendam afastar a equiparação da herança a pessoa coletiva, para efeitos do AIMI, conforme previsto no art.º 135.º E do Código do IMI.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:AIMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20250415
+DTEND;TZID=Europe/Lisbon:20250415
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250510
+DTEND;TZID=Europe/Lisbon:20250520
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / SS
+DTSTART;TZID=Europe/Lisbon:20250512
+DTEND;TZID=Europe/Lisbon:20250512
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250509
+DTEND;TZID=Europe/Lisbon:20250509
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20250515
+DTEND;TZID=Europe/Lisbon:20250515
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250520
+DTEND;TZID=Europe/Lisbon:20250520
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250526
+DTEND;TZID=Europe/Lisbon:20250526
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em março.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250526
+DTEND;TZID=Europe/Lisbon:20250526
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal trimestral, relativa às operações efetuadas no 1.º trimestre.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251215
+DTEND;TZID=Europe/Lisbon:20251215
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC
+DTSTART;TZID=Europe/Lisbon:20251215
+DTEND;TZID=Europe/Lisbon:20251215
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento por conta e Pagamento adicional por conta (se aplicável) em IRC
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251226
+DTEND;TZID=Europe/Lisbon:20251226
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em outubro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20251222
+DTEND;TZID=Europe/Lisbon:20251222
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento por conta em IRS - categoria B
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251222
+DTEND;TZID=Europe/Lisbon:20251222
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20251222
+DTEND;TZID=Europe/Lisbon:20251222
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20251222
+DTEND;TZID=Europe/Lisbon:20251222
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20251223
+DTEND;TZID=Europe/Lisbon:20251223
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC
+DTSTART;TZID=Europe/Lisbon:20251231
+DTEND;TZID=Europe/Lisbon:20251231
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Opção pelo regime especial de determinação da matéria coletável aplicável à marinha mercante.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20251231
+DTEND;TZID=Europe/Lisbon:20251231
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de outubro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20251201
+DTEND;TZID=Europe/Lisbon:20251231
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de dezembro 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20251215
+DTEND;TZID=Europe/Lisbon:20251215
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20251117
+DTEND;TZID=Europe/Lisbon:20251117
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251117
+DTEND;TZID=Europe/Lisbon:20251117
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251120
+DTEND;TZID=Europe/Lisbon:20251120
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal trimestral, relativa às operações efetuadas no 3.º trimestre.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251125
+DTEND;TZID=Europe/Lisbon:20251125
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em setembro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251120
+DTEND;TZID=Europe/Lisbon:20251120
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Modelo P2 ou da guia Modelo 1074, pelos retalhistas sujeitos ao regime de tributação previsto no artigo 60.º do CIVA, consoante haja, ou não, imposto a pagar, relativo ao 3.º trimestre.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251120
+DTEND;TZID=Europe/Lisbon:20251120
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20251120
+DTEND;TZID=Europe/Lisbon:20251120
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20251120
+DTEND;TZID=Europe/Lisbon:20251120
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20251121
+DTEND;TZID=Europe/Lisbon:20251121
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251125
+DTEND;TZID=Europe/Lisbon:20251125
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal trimestral, relativa às operações efetuadas no 3.º trimestre.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20251115
+DTEND;TZID=Europe/Lisbon:20251115
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20251202
+DTEND;TZID=Europe/Lisbon:20251202
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de setembro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251202
+DTEND;TZID=Europe/Lisbon:20251202
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Inscrição no regime de reembolso de IVA mensal
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMI
+DTSTART;TZID=Europe/Lisbon:20251202
+DTEND;TZID=Europe/Lisbon:20251202
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IMI (Imposto Municipal sobre Imóveis) - Superior a 100€ e inferior a 500€
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMI
+DTSTART;TZID=Europe/Lisbon:20251202
+DTEND;TZID=Europe/Lisbon:20251202
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IMI (Imposto Municipal sobre Imóveis) - Superior a 500€
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia SS
+DTSTART;TZID=Europe/Lisbon:20251202
+DTEND;TZID=Europe/Lisbon:20251202
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Opção pela Declaração Trimestral - TI contabilidade organizada 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20251101
+DTEND;TZID=Europe/Lisbon:20251202
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de novembro 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20251210
+DTEND;TZID=Europe/Lisbon:20251222
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / SS
+DTSTART;TZID=Europe/Lisbon:20251210
+DTEND;TZID=Europe/Lisbon:20251210
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251222
+DTEND;TZID=Europe/Lisbon:20251222
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em outubro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20251205
+DTEND;TZID=Europe/Lisbon:20251205
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20251215
+DTEND;TZID=Europe/Lisbon:20251215
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20250831
+DTEND;TZID=Europe/Lisbon:20250831
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250831
+DTEND;TZID=Europe/Lisbon:20250831
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20250815
+DTEND;TZID=Europe/Lisbon:20250815
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250901
+DTEND;TZID=Europe/Lisbon:20250901
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de junho.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMI
+DTSTART;TZID=Europe/Lisbon:20250901
+DTEND;TZID=Europe/Lisbon:20250901
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IMI (Imposto Municipal sobre Imóveis) - Superior a 500€
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250901
+DTEND;TZID=Europe/Lisbon:20250901
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IRS relativo ao ano anterior
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20250801
+DTEND;TZID=Europe/Lisbon:20250901
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de agosto
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250910
+DTEND;TZID=Europe/Lisbon:20250922
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / SS
+DTSTART;TZID=Europe/Lisbon:20250910
+DTEND;TZID=Europe/Lisbon:20250910
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250922
+DTEND;TZID=Europe/Lisbon:20250922
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em junho.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250922
+DTEND;TZID=Europe/Lisbon:20250922
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em julho.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250905
+DTEND;TZID=Europe/Lisbon:20250905
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20250915
+DTEND;TZID=Europe/Lisbon:20250915
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250915
+DTEND;TZID=Europe/Lisbon:20250915
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250925
+DTEND;TZID=Europe/Lisbon:20250925
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em junho.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250925
+DTEND;TZID=Europe/Lisbon:20250925
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal trimestral, relativa às operações efetuadas no 2.º trimestre.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250922
+DTEND;TZID=Europe/Lisbon:20250922
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal trimestral, relativa às operações efetuadas no 2.º trimestre.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250925
+DTEND;TZID=Europe/Lisbon:20250925
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em julho. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250922
+DTEND;TZID=Europe/Lisbon:20250922
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20250922
+DTEND;TZID=Europe/Lisbon:20250922
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250922
+DTEND;TZID=Europe/Lisbon:20250922
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento por conta em IRS - categoria B
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250526
+DTEND;TZID=Europe/Lisbon:20250526
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250526
+DTEND;TZID=Europe/Lisbon:20250526
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Modelo P2 ou da guia Modelo 1074, pelos retalhistas sujeitos ao regime de tributação previsto no artigo 60.º do CIVA, consoante haja, ou não, imposto a pagar, relativo ao 1.º trimestre.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20250520
+DTEND;TZID=Europe/Lisbon:20250520
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20250522
+DTEND;TZID=Europe/Lisbon:20250522
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20250520
+DTEND;TZID=Europe/Lisbon:20250520
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250530
+DTEND;TZID=Europe/Lisbon:20250530
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em março.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250530
+DTEND;TZID=Europe/Lisbon:20250530
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal trimestral, relativa às operações efetuadas no 1.º trimestre.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC
+DTSTART;TZID=Europe/Lisbon:20250531
+DTEND;TZID=Europe/Lisbon:20250531
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 54, por transmissão eletrónica de dados, por qualquer entidade, residente ou com estabelecimento estável, em território português, que integre um grupo no qual alguma das entidades esteja sujeita à apresentação de uma declaração de informação financeira e fiscal por país ou por jurisdição fiscal.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250602
+DTEND;TZID=Europe/Lisbon:20250602
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de março.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250602
+DTEND;TZID=Europe/Lisbon:20250602
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 18, por transmissão eletrónica de dados, pelas entidades emitentes de vales de refeição e outros títulos de compensação extrassalarial.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMI
+DTSTART;TZID=Europe/Lisbon:20250630
+DTEND;TZID=Europe/Lisbon:20250630
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IMI (Imposto Municipal sobre Imóveis) - Igual ou inferior a 100€ - Despacho SEAF n.º 79/2025 XXIV
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMI
+DTSTART;TZID=Europe/Lisbon:20250630
+DTEND;TZID=Europe/Lisbon:20250630
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IMI (Imposto Municipal sobre Imóveis) - Superior a 100€ e inferior a 500€  - Despacho SEAF n.º 79/2025 XXIV
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMI
+DTSTART;TZID=Europe/Lisbon:20250630
+DTEND;TZID=Europe/Lisbon:20250630
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IMI (Imposto Municipal sobre Imóveis) - Superior a 500€  - Despacho SEAF n.º 79/2025 XXIV
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia AIMI
+DTSTART;TZID=Europe/Lisbon:20250602
+DTEND;TZID=Europe/Lisbon:20250602
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega pelos sujeitos passivos casados sob os regimes de comunhão de bens, que não optem pela tributação conjunta para efeitos do Adicional ao Imposto Municipal sobre Imóveis (AIMI), de declaração conjunta identificando a titularidade dos prédios que são bens próprios de cada um deles e os que são bens comuns do casal, caso pretendam ser tributados individualmente em função dos seus prédios e da sua parte nos bens comuns, conforme previsto no artigo 135.º-D do Código do IMI.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:AIMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20250501
+DTEND;TZID=Europe/Lisbon:20250602
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de maio 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20250515
+DTEND;TZID=Europe/Lisbon:20250515
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250610
+DTEND;TZID=Europe/Lisbon:20250620
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / SS
+DTSTART;TZID=Europe/Lisbon:20250611
+DTEND;TZID=Europe/Lisbon:20250611
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250605
+DTEND;TZID=Europe/Lisbon:20250605
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20250616
+DTEND;TZID=Europe/Lisbon:20250616
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250616
+DTEND;TZID=Europe/Lisbon:20250616
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250620
+DTEND;TZID=Europe/Lisbon:20250620
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em abril.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250620
+DTEND;TZID=Europe/Lisbon:20250620
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20250620
+DTEND;TZID=Europe/Lisbon:20250620
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20250624
+DTEND;TZID=Europe/Lisbon:20250624
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20250620
+DTEND;TZID=Europe/Lisbon:20250620
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e Pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250625
+DTEND;TZID=Europe/Lisbon:20250625
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em abril.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS
+DTSTART;TZID=Europe/Lisbon:20250401
+DTEND;TZID=Europe/Lisbon:20250630
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio ou confirmação, caso esteja abrangido pela declaração automática, por transmissão eletrónica de dados, da declaração de rendimentos Modelo 3 de IRS e respectivos anexos.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250630
+DTEND;TZID=Europe/Lisbon:20250630
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 49 por transmissão eletrónica de dados, pelos sujeitos passivos que tenham auferido rendimentos de fontes estrangeiras relativamente aos quais haja lugar à atribuição de crédito de imposto por dupla tributação internacional quando o montante do imposto pago no Estado da fonte não esteja determinado até ao termo do prazo geral de entrega da declaração Modelo 3.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20250615
+DTEND;TZID=Europe/Lisbon:20250615
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250630
+DTEND;TZID=Europe/Lisbon:20250630
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de abril.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250630
+DTEND;TZID=Europe/Lisbon:20250630
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 19, por transmissão eletrónica de dados, pelas entidades patronais que criem ou apliquem, em benefício de trabalhadores ou membros de órgãos sociais, de planos de opções, de subscrição, de atribuição ou outros de efeito equivalente.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20250601
+DTEND;TZID=Europe/Lisbon:20250630
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de junho
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250710
+DTEND;TZID=Europe/Lisbon:20250721
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / SS
+DTSTART;TZID=Europe/Lisbon:20250710
+DTEND;TZID=Europe/Lisbon:20250710
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250722
+DTEND;TZID=Europe/Lisbon:20250722
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em maio.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250707
+DTEND;TZID=Europe/Lisbon:20250707
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20250715
+DTEND;TZID=Europe/Lisbon:20250715
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250715
+DTEND;TZID=Europe/Lisbon:20250715
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMI
+DTSTART;TZID=Europe/Lisbon:20250715
+DTEND;TZID=Europe/Lisbon:20250715
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 2, por transmissão eletrónica de dados, por parte das entidades fornecedoras de água, energia e do serviço fixo de telefones, dos contratos celebrados com os seus clientes, bem como as suas alterações, que se tenham verificado no trimestre anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMT
+DTSTART;TZID=Europe/Lisbon:20250715
+DTEND;TZID=Europe/Lisbon:20250715
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio por transmissão eletrónica de dados de relação pelos serviços competentes do Ministério dos Negócios Estrangeiros, comprovativo de transmissão de imóveis situados em Portugal, operada no estrangeiro e legalizados no trimestre anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMT
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250725
+DTEND;TZID=Europe/Lisbon:20250725
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em maio.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS / IRC / IVA / SELO
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250725
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Informação Empresarial Simplificada / Declaração Anual (IES/DA), por transmissão eletrónica de dados, pelos sujeitos passivos a ela obrigados, cujo período de tributação seja coincidente com o ano civil,com os correspondentes anexos. Despacho SEAF n.º 2/2025 - XXV, de 09/06
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA / SELO
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250721
+DTEND;TZID=Europe/Lisbon:20250721
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250225
+DTEND;TZID=Europe/Lisbon:20250225
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Afetação de despesas e imóveis à atividade do sujeito passivo na categoria B
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250217
+DTEND;TZID=Europe/Lisbon:20250217
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação relativa aos contrato de arrendamento de longa duração
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250217
+DTEND;TZID=Europe/Lisbon:20250217
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação dos membros do agregado familiar que frequentam estabelecimentos de ensino situados em território do interior ou das regiões autónomas e o valor total das respetivas despesas suportadas
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250217
+DTEND;TZID=Europe/Lisbon:20250217
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Registo das faturas ou outro documento que sejam relativos a arrendamento de que resulte a transferência da residência permanente para um território do interior
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250220
+DTEND;TZID=Europe/Lisbon:20250220
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em dezembro do ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250220
+DTEND;TZID=Europe/Lisbon:20250220
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal trimestral, relativa às operações efetuadas no 4.º trimestre do ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250220
+DTEND;TZID=Europe/Lisbon:20250220
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250220
+DTEND;TZID=Europe/Lisbon:20250220
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Modelo P2 ou da guia Modelo 1074, pelos retalhistas sujeitos ao regime de tributação previsto no artigo 60.º do CIVA, consoante haja, ou não, imposto a pagar, relativa ao 4.º trimestre do ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20250220
+DTEND;TZID=Europe/Lisbon:20250220
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20250220
+DTEND;TZID=Europe/Lisbon:20250220
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250228
+DTEND;TZID=Europe/Lisbon:20250228
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Modelo 10, relativa ao ano anterior, pelos sujeitos passivos que sejam devedores de rendimentos que não foram declarados na declaração mensal de remunerações. Despacho n.º 14/2025-XXIV da SEAF, de 31/01
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250225
+DTEND;TZID=Europe/Lisbon:20250225
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para confirmação e comunicação, pelos adquirentes de bens e serviços, de faturas no E-fatura.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250225
+DTEND;TZID=Europe/Lisbon:20250225
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em dezembro do ano anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250225
+DTEND;TZID=Europe/Lisbon:20250225
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal trimestral, relativa às operações efetuadas no 4.º trimestre. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC
+DTSTART;TZID=Europe/Lisbon:20250228
+DTEND;TZID=Europe/Lisbon:20250228
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Opção pelo Regime Simplificado de determinação da matéria coletável.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250228
+DTEND;TZID=Europe/Lisbon:20250228
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 25, por transmissão eletrónica de dados, pelas entidades beneficiárias de donativos fiscalmente relevantes no âmbito do regime consagrado no Estatuto dos Benefícios Fiscais e do Estatuto do Mecenato Científico recebidos no ano anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250228
+DTEND;TZID=Europe/Lisbon:20250228
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de dezembro do ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250228
+DTEND;TZID=Europe/Lisbon:20250228
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 42, pelas entidades que paguem subsídios ou subvenções não reembolsáveis no âmbito do exercício de uma atividade abrangida pelo artigo 3.º do CIRS, ou a sujeitos passivos de IRC, referente aos rendimentos atribuídos no ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250228
+DTEND;TZID=Europe/Lisbon:20250228
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 39, por transmissão eletrónica de dados, pelas entidades devedoras ou entidades que tenham pago ou colocado à disposição dos respetivos titulares os rendimentos a que se refere o artigo 71.º do CIRS ou quaisquer rendimentos sujeitos a retenção na fonte a título definitivo, no ano anterior, cujos titulares sejam residentes e não beneficiem de isenção ou redução de taxa.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250228
+DTEND;TZID=Europe/Lisbon:20250228
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 16, por transmissão eletrónica de dados, pelas Entidades gestoras dos Fundos de Poupança em Ações.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20250201
+DTEND;TZID=Europe/Lisbon:20250228
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de fevereiro de 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20250215
+DTEND;TZID=Europe/Lisbon:20250215
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250310
+DTEND;TZID=Europe/Lisbon:20250320
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / SS
+DTSTART;TZID=Europe/Lisbon:20250310
+DTEND;TZID=Europe/Lisbon:20250310
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250305
+DTEND;TZID=Europe/Lisbon:20250305
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250317
+DTEND;TZID=Europe/Lisbon:20250317
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo limite de disponibilização por parte da Autoridade Tributária da informação sobre as deduções à coleta de IRS no Portal das Finanças.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20250317
+DTEND;TZID=Europe/Lisbon:20250317
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250317
+DTEND;TZID=Europe/Lisbon:20250317
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20250324
+DTEND;TZID=Europe/Lisbon:20250324
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250320
+DTEND;TZID=Europe/Lisbon:20250320
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em janeiro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250320
+DTEND;TZID=Europe/Lisbon:20250320
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20250320
+DTEND;TZID=Europe/Lisbon:20250320
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20250320
+DTEND;TZID=Europe/Lisbon:20250320
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250325
+DTEND;TZID=Europe/Lisbon:20250325
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em janeiro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20250315
+DTEND;TZID=Europe/Lisbon:20250315
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo limite para apresentar reclamação do montante das deduções à coleta de IRS pelos contribuintes.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo de opção, através da entrega da Declaração de alterações, para os sujeitos passivos de IRS que pretendam alteração entre o regime simplificado e o regime da contabilidade organizada. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 13, por transmissão eletrónica de dados, pelas instituições de crédito e sociedades financeiras que intervenham nas operações com valores mobiliários, warrants autónomos e instrumentos financeiros derivados.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de janeiro.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 38, por transmissão eletrónica de dados, pelas instituições de crédito, sociedades financeiras e as demais entidades que prestem serviços de pagamento, relativamente às transferências transfronteiras e envios de fundos que tenham como destinatário entidades localizadas em país, território ou região com regime de tributação privilegiada mais favorável, com exceção das efetuadas por pessoas coletivas de direito público.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração de alterações, por transmissão eletrónica de dados, para opção pelo regime especial de tributação de grupos de sociedades (RETGS), ou para comunicação de inclusão ou de saída de sociedades do perímetro (exceto, neste último caso, se a alteração ocorreu por cessação de atividade) ou ainda de renúncia ou cessação de aplicação do regime nos casos em que o período de tributação coincida com o ano civil.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC
+DTSTART;TZID=Europe/Lisbon:20250331
+DTEND;TZID=Europe/Lisbon:20250331
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração de alterações, por transmissão eletrónica de dados, para optar ou renunciar, pela entidade dominante, relativamente aos gastos de financiamento líquidos do grupo.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IS
+DTSTART;TZID=Europe/Lisbon:20250922
+DTEND;TZID=Europe/Lisbon:20250922
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20250919
+DTEND;TZID=Europe/Lisbon:20250919
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250930
+DTEND;TZID=Europe/Lisbon:20250930
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de julho.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20250930
+DTEND;TZID=Europe/Lisbon:20250930
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio, por transmissão eletrónica de dados, do pedido de restituição IVA pelos sujeitos passivos do imposto suportado, no ano civil anterior, noutro Estado Membro ou país terceiro (neste caso em suporte de papel), desde que o montante a reembolsar seja igual ou superior a € 50, tal como refere o Decreto-Lei n.º 186/2009, de 12 de agosto.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRC
+DTSTART;TZID=Europe/Lisbon:20250930
+DTEND;TZID=Europe/Lisbon:20250930
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento por conta e Pagamento adicional por conta (se aplicável) em IRC
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia AIMI
+DTSTART;TZID=Europe/Lisbon:20250930
+DTEND;TZID=Europe/Lisbon:20250930
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do adicional ao imposto municipal sobre imóveis 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:AIMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IUC
+DTSTART;TZID=Europe/Lisbon:20250901
+DTEND;TZID=Europe/Lisbon:20250930
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do Imposto Único de Circulação de setembro 2025
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IUC
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia Intrastat
+DTSTART;TZID=Europe/Lisbon:20250915
+DTEND;TZID=Europe/Lisbon:20250915
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Intrastat por parte dos sujeitos passivos cujos montantes anuais transacionados ultrapassem o limiar de assimilação definido pelo INE, anualmente, relativamente às operações do mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Intrastat
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia CST Energia e Distribuição Alimentar
+DTSTART;TZID=Europe/Lisbon:20250920
+DTEND;TZID=Europe/Lisbon:20250920
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 59 utilizando um formato digital específico, para posterior entrega através do serviço de atendimento e-balcão, pelas entidades referidas no artigo 2.º do regime das contribuições de solidariedade temporária sobre os setores da energia e da distribuição alimentar, com período de tributação coincidente com o ano civil, para os valores apurados com referência ao ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:CST Energia e Distribuição Alimentar
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia CST Energia e Distribuição Alimentar
+DTSTART;TZID=Europe/Lisbon:20250920
+DTEND;TZID=Europe/Lisbon:20250920
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 60, por transmissão eletrónica de dados, através de funcionalidade específica integrada no serviço de atendimento e-balcão, pelas entidades referidas no artigo 5.º, do regime das contribuições de solidariedade temporária sobre os setores da energia e da distribuição alimentar, com período de tributação coincidente com o ano civil, para os valores apurados com referência ao ano anterior. ¿ CD ¿ NG
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:CST Energia e Distribuição Alimentar
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20251010
+DTEND;TZID=Europe/Lisbon:20251020
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251020
+DTEND;TZID=Europe/Lisbon:20251020
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em agosto.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / SS
+DTSTART;TZID=Europe/Lisbon:20251010
+DTEND;TZID=Europe/Lisbon:20251010
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20251006
+DTEND;TZID=Europe/Lisbon:20251006
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20251015
+DTEND;TZID=Europe/Lisbon:20251015
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251015
+DTEND;TZID=Europe/Lisbon:20251015
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMI
+DTSTART;TZID=Europe/Lisbon:20251015
+DTEND;TZID=Europe/Lisbon:20251015
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 2, por transmissão eletrónica de dados, por parte das entidades fornecedoras de água, energia e do serviço fixo de telefones, dos contratos celebrados com os seus clientes, bem como as suas alterações, que se tenham verificado no trimestre anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IMT
+DTSTART;TZID=Europe/Lisbon:20251015
+DTEND;TZID=Europe/Lisbon:20251015
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio por transmissão eletrónica de dados de relação pelos serviços competentes do Ministério dos Negócios Estrangeiros, comprovativo de transmissão de imóveis situados em Portugal, operada no estrangeiro e legalizados no trimestre anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMT
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Ultimo dia IVA
+DTSTART;TZID=Europe/Lisbon:20251027
+DTEND;TZID=Europe/Lisbon:20251027
+
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em agosto.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:SS
+DTSTART;TZID=Europe/Lisbon:20250110
+DTEND;TZID=Europe/Lisbon:20250120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento das contribuições para a Segurança Social
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS / SS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250110
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Mensal de Remunerações AT/SS, por transmissão eletrónica de dados, pelas entidades devedoras de rendimentos do trabalho dependente para comunicação dos rendimentos e respetivas retenções de imposto, das deduções efetuadas relativamente a contribuições obrigatórias para regimes de proteção social e subsistemas legais de saúde e a quotizações sindicais, relativas ao mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / SS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS / IRC / IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250106
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Comunicação, por transmissão eletrónica de dados, dos elementos das faturas emitidas no mês anterior pelas pessoas singulares ou coletivas que tenham sede, estabelecimento, estável ou domicílio fiscal em território português e que aqui pratiquem operações sujeitas a IVA.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC / IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS / IMT / IS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250115
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 11, por transmissão eletrónica de dados, pelos Notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades ou profissionais com competência para autenticar documentos particulares que titulem atos ou contratos sujeitos a imposto sobre o rendimento ou património, das relações dos atos praticados no mês anterior. 
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IMT / IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250115
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Prazo para opção pela modalidade de pagamento do IVA das importações de bens através da declaração periódica mensal no Portal das Finanças, para começar no mês seguinte.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IMT
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250115
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio por transmissão eletrónica de dados de relação pelos serviços competentes do Ministério dos Negócios Estrangeiros, comprovativo de transmissão de imóveis situados em Portugal, operada no estrangeiro e legalizados no trimestre anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMT
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IMI
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250115
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 2, por transmissão eletrónica de dados, por parte das entidades fornecedoras de água, energia e do serviço fixo de telefones, dos contratos celebrados com os seus clientes, bem como as suas alterações, que se tenham verificado no trimestre anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IMI
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega da Declaração Mensal de Imposto do Selo e respetivo pagamento.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Periódica, por transmissão eletrónica de dados, acompanhada dos anexos que se mostrem devidos, pelos sujeitos passivos do regime normal mensal, relativa às operações efetuadas em novembro do ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal mensal que no mês anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membros, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA, e para os sujeitos passivos do regime normal trimestral quando o total das transmissões intracomunitárias de bens a incluir na declaração tenha no trimestre em curso (ou em qualquer mês do trimestre) excedido o montante de € 50.000.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Recapitulativa, por transmissão eletrónica de dados, pelos sujeitos passivos do regime normal trimestral que no trimestre anterior tenham efetuado transmissões intracomunitárias de bens e/ou prestações de serviços a sujeitos passivos registados noutros Estados Membro, no trimestre anterior, quando tais operações sejam aí localizadas nos termos do artigo 6.º do CIVA e o montante das transmissões intracomunitárias a incluir não tenha excedido € 50.000 no trimestre em curso ou em qualquer um dos 4 trimestres anteriores.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS / IRC 
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da declaração e pagamento do IRS e IRC retido no pagamento ou colocação à disposição dos rendimentos, referentes ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS / IRC 
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega, pelos devedores de rendimentos obrigados à retenção total ou parcial de imposto, aos sujeitos passivos, de documento comprovativo das importâncias pagas no ano anterior, do imposto retido na fonte e das deduções a que eventualmente tenha havido lugar.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega, pelas entidades que suportem encargos, preços ou vantagens económicas referidos no n.º 4 do artigo 24.º ou por entidade compreendida no âmbito do n.º 10 do artigo 2.º, aos sujeitos passivos, de documento comprovativo dos rendimentos relativos a planos de opções, de subscrição, de atribuição ou outros de efeito equivalente.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250120
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Entrega de declaração, pelas entidades registadoras ou depositárias de valores mobiliários, aos investidores, onde constem os movimentos de registo efetuados no ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:Banco de Portugal
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250122
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: COPE - Comunicação de Operações e Posições com o Exterior relativas ao mês anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:Banco de Portugal
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IVA
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250127
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Pagamento do IVA a efetuar pelos sujeitos passivos do regime normal mensal, relativo às operações efetuadas em novembro do ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IVA
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY;LANGUAGE=pt:IRC / IRS
+DTSTART;TZID=Europe/Lisbon:20250101
+DTEND;TZID=Europe/Lisbon:20250131
+//LOCATION:900 Jay St.\, Brooklyn
+DESCRIPTION: Envio da Declaração Modelo 30 dos rendimentos pagos ou colocados à disposição de sujeitos passivos não residentes no mês de novembro do ano anterior.
+STATUS:CONFIRMED
+SEQUENCE:3
+BEGIN:VALARM
+TRIGGER:-PT10M
+DESCRIPTION:IRC / IRS
+ACTION:DISPLAY
+END:VALARM
+END:VEVENT
+END:VCALENDAR

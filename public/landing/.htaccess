@@ -1,0 +1,13 @@
+# Landing Page - Ficheiros Estáticos
+
+# Desabilitar rewrite para ficheiros desta pasta
+
+<IfModule mod_rewrite.c>
+    RewriteEngine Off
+</IfModule>
+
+# Permitir acesso a todos os ficheiros
+
+<FilesMatch "\.(html|css|js|png|jpg|jpeg|gif|svg|ico|woff|woff2|ttf|eot)$">
+Require all granted
+</FilesMatch>

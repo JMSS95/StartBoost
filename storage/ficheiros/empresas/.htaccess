@@ -1,0 +1,5 @@
+# Proteger ficheiros sensíveis das empresas
+# Apenas acesso via PHP autenticado
+
+Order Deny,Allow
+Deny from all

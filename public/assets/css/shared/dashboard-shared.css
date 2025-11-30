@@ -1,0 +1,87 @@
+/* Dashboard Shared - Estilos comuns a todos os dashboards */
+
+/* Avatar header - azul dashboard */
+.avatar.avatar-header-dashboard {
+  background-color: #206bc4 !important;
+  color: white !important;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Avatar header - azul consultor */
+.avatar.avatar-header-consultor {
+  background-color: #0054a6 !important;
+  color: white !important;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Link dropdown com cursor */
+.nav-link-dropdown {
+  cursor: pointer;
+}
+
+/* Filtros e pesquisas */
+.filter-year-select {
+  width: 150px;
+}
+
+.search-table-input {
+  width: 200px;
+}
+
+.btn-fixed-height {
+  height: 31px;
+}
+
+/* Modals largos */
+.modal-dialog-70vw {
+  max-width: 70vw;
+}
+
+.modal-dialog-80vw {
+  max-width: 80vw;
+  max-height: 90vh;
+}
+
+.modal-content-90vh {
+  max-height: 90vh;
+}
+
+.modal-body-scroll {
+  max-height: calc(90vh - 120px);
+  overflow-y: auto;
+}
+
+/* Charts */
+.chart-container-lg {
+  min-height: 420px;
+}
+
+.chart-container-md {
+  min-height: 320px;
+}
+
+.chart-container-sm {
+  min-height: 280px;
+}
+
+/* Texto pequeno */
+.text-xs {
+  font-size: 0.75rem;
+}
+
+/* AG Grid Badges - garantir texto branco */
+.ag-theme-alpine .badge {
+  color: #fff !important;
+}

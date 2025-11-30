@@ -1,0 +1,46 @@
+body {
+  background: 
+   linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+   url("https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=100") 
+  no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container-custom {
+  background: rgba(255,255,255,0.95);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  overflow: hidden;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.form-col {
+  padding: 2rem;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+.carousel img {
+  border-radius: 0;
+  object-fit: cover;
+  height: 100%;
+}
+
+.form-label i {
+  color: #1e88e5;
+  margin-right: 6px;
+}
+    
+.btn-primary {
+  background-color: #1e88e5;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #1565c0;
+}
